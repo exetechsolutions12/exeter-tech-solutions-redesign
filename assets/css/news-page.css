@@ -1608,3 +1608,16 @@
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
 }
+
+
+/* Give every News article panel one consistent, flat navy-blue fill.
+   Remove gradients/overlays from the panel itself so its colour is even
+   from edge to edge and top to bottom. */
+.news-page .news-grid > article,
+.news-page .news-grid > article.news-card,
+.news-page .news-grid > article.news-feature {
+  background: #0d3453 !important;
+  background-color: #0d3453 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
