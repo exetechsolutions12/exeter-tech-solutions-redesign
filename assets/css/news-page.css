@@ -1122,3 +1122,56 @@
     max-height: 400px !important;
   }
 }
+
+
+/* Per-article image sizing overrides. These ID-level selectors deliberately
+   override the older gift-card and local-update image rules, which previously
+   kept those photos smaller than the Digital Confidence image. */
+ {
+  display: grid !important;
+  grid-template-columns: minmax(0, .82fr) minmax(500px, 1.18fr) !important;
+  align-items: center !important;
+  column-gap: 36px !important;
+}
+ {
+  display: block !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: 560px !important;
+  min-height: 560px !important;
+  max-height: 560px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 26px !important;
+  clip-path: inset(0 round 26px) !important;
+  margin: 0 !important;
+  justify-self: stretch !important;
+  align-self: center !important;
+}
+
+@media (max-width: 900px) {
+ {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 22px !important;
+  }
+ {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    width: min(100%, 620px) !important;
+    max-width: 620px !important;
+    height: 500px !important;
+    min-height: 500px !important;
+    max-height: 500px !important;
+    justify-self: center !important;
+  }
+}
+@media (max-width: 520px) {
+ {
+    height: 400px !important;
+    min-height: 400px !important;
+    max-height: 400px !important;
+  }
+}
