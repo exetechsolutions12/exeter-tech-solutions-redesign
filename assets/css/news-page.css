@@ -1398,3 +1398,83 @@
     padding-left: 0 !important;
   }
 }
+
+
+/* Recent-work card: intro and photo share the first row; follow-up copy and
+   calls to action run across the full card width beneath the image. */
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  grid-template-rows: auto auto !important;
+  column-gap: 36px !important;
+  row-gap: 22px !important;
+  align-items: start !important;
+}
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-recent-intro {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  align-self: start !important;
+  min-width: 0 !important;
+  background: transparent !important;
+}
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-local-update-image {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  align-self: start !important;
+  justify-self: stretch !important;
+  margin: 92px 0 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 500px !important;
+  min-height: 500px !important;
+  max-height: 500px !important;
+  object-fit: contain !important;
+  object-position: top center !important;
+  border-radius: 26px !important;
+  clip-path: inset(0 round 26px) !important;
+}
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-feature-bottom {
+  grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-feature-bottom .button-row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+@media (max-width: 900px) {
+  .news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-recent-intro {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+  .news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-local-update-image {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    margin: 0 auto !important;
+    width: min(100%, 560px) !important;
+    max-width: 560px !important;
+    height: 460px !important;
+    min-height: 460px !important;
+    max-height: 460px !important;
+  }
+  .news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-feature-bottom {
+    grid-column: 1 !important;
+    grid-row: 3 !important;
+  }
+}
+@media (max-width: 520px) {
+  .news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-local-update-image {
+    height: 380px !important;
+    min-height: 380px !important;
+    max-height: 380px !important;
+  }
+}
