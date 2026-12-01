@@ -12809,3 +12809,60 @@ html body main .lead {
     line-height: 1.7 !important;
   }
 }
+
+
+
+/* Site-wide CTA buttons: match the cyan-outlined pill shown on the News page. */
+html body .btn,
+html body a.btn,
+html body button.btn,
+html body input.btn,
+html body .button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  min-height: 108px !important;
+  padding: 24px 48px !important;
+  border: 4px solid #83d9ee !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(1.25rem, 2.2vw, 1.9rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.15 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease !important;
+}
+html body .btn:hover,
+html body a.btn:hover,
+html body button.btn:hover,
+html body input.btn:hover,
+html body .button:hover {
+  background: rgba(131, 217, 238, .12) !important;
+  background-color: rgba(131, 217, 238, .12) !important;
+  border-color: #a2eaff !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+@media (max-width: 700px) {
+  html body .btn,
+  html body a.btn,
+  html body button.btn,
+  html body input.btn,
+  html body .button {
+    min-height: 76px !important;
+    padding: 18px 30px !important;
+    border-width: 3px !important;
+    font-size: 1.25rem !important;
+  }
+}
