@@ -1386,3 +1386,15 @@
   content: none !important;
   display: none !important;
 }
+
+
+/* Give the article copy a more comfortable inset from the left card border. */
+.news-page .news-grid > article.news-feature > .news-feature-copy {
+  padding-left: 22px !important;
+  box-sizing: border-box !important;
+}
+@media (max-width: 620px) {
+  .news-page .news-grid > article.news-feature > .news-feature-copy {
+    padding-left: 0 !important;
+  }
+}
