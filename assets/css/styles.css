@@ -8469,7 +8469,7 @@ a.btn,
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  padding: 12px 28px !important;
+  padding: 10px 23px !important;
   border: 2px solid #56b4ce !important;
   border-radius: 999px !important;
   background: transparent !important;
@@ -12721,10 +12721,10 @@ html body main [class~="eyebrow"][class~="eyebrow"][class~="eyebrow"][class~="ey
   background-image: none !important;
   color: #83d9ee !important;
   font-family: 'Poppins', sans-serif !important;
-  font-size: 22px !important;
+  font-size: 18px !important;
   font-style: normal !important;
   font-weight: 600 !important;
-  letter-spacing: 2.6px !important;
+  letter-spacing: 2.1px !important;
   line-height: 1.25 !important;
   text-transform: uppercase !important;
   text-shadow: none !important;
