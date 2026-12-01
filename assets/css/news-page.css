@@ -1276,3 +1276,58 @@
     max-height: 380px !important;
   }
 }
+
+
+/* Digital Confidence article: restore a balanced text/image layout. */
+.news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  column-gap: 28px !important;
+  align-items: center !important;
+}
+.news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > .news-feature-copy {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+.news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > img {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  height: 520px !important;
+  min-height: 520px !important;
+  max-height: 520px !important;
+  object-fit: contain !important;
+  justify-self: center !important;
+  align-self: center !important;
+  border-radius: 26px !important;
+  clip-path: inset(0 round 26px) !important;
+}
+@media (max-width: 900px) {
+  .news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 22px !important;
+  }
+  .news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > .news-feature-copy {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+  .news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > img {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    width: min(100%, 520px) !important;
+    max-width: 520px !important;
+    height: 500px !important;
+    min-height: 500px !important;
+    max-height: 500px !important;
+  }
+}
+@media (max-width: 520px) {
+  .news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > img {
+    height: 380px !important;
+    min-height: 380px !important;
+    max-height: 380px !important;
+  }
+}
