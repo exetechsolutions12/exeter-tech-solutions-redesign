@@ -12866,3 +12866,37 @@ html body .button:hover {
     font-size: 1.25rem !important;
   }
 }
+
+
+
+/* Homepage "How I can help" label: use the same large cyan-outlined pill
+   treatment as the site CTA buttons, rather than the smaller eyebrow style. */
+html body main #support-options .section-title > .eyebrow {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  min-height: 108px !important;
+  padding: 24px 48px !important;
+  border: 4px solid #83d9ee !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(1.25rem, 2.2vw, 1.9rem) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.15 !important;
+  text-transform: none !important;
+  box-shadow: none !important;
+}
+@media (max-width: 700px) {
+  html body main #support-options .section-title > .eyebrow {
+    min-height: 76px !important;
+    padding: 18px 30px !important;
+    border-width: 3px !important;
+    font-size: 1.25rem !important;
+  }
+}
