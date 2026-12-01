@@ -1478,3 +1478,28 @@
     max-height: 380px !important;
   }
 }
+
+
+/* Remove dark editable-content blocks inside the recent-work article.
+   The card keeps its pale-blue outline; text sits directly on the card surface. */
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy *,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom > *:not(.button-row),
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom p {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy p,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy h2,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy time,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy .eyebrow,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-highlights,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-highlights li {
+  border: 0 !important;
+  outline: 0 !important;
+  border-radius: 0 !important;
+}
