@@ -1314,37 +1314,3 @@
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
-
-
-
-/* Force portfolio copy areas onto light surfaces for reliable contrast. */
-body.website-services-page .website-portfolio-card-content,
-body.website-services-page .website-portfolio-case-study,
-body.website-services-page .website-portfolio-homepage-feature,
-body.website-services-page .website-portfolio-feature-content,
-body.website-services-page .website-portfolio-swish-feature-content {
-  background-color: #ffffff !important;
-  color: #172b45 !important;
-}
-body.website-services-page .website-portfolio-card-content h3,
-body.website-services-page .website-portfolio-card-content h4,
-body.website-services-page .website-portfolio-homepage-feature h4,
-body.website-services-page .website-portfolio-feature-content h4,
-body.website-services-page .website-portfolio-swish-feature-content h4 {
-  color: #12345a !important;
-  opacity: 1 !important;
-}
-body.website-services-page .website-portfolio-card-content p,
-body.website-services-page .website-portfolio-homepage-feature p,
-body.website-services-page .website-portfolio-feature-content p,
-body.website-services-page .website-portfolio-swish-feature-content p {
-  color: #34465c !important;
-  opacity: 1 !important;
-}
-body.website-services-page .website-portfolio-card-content a {
-  color: #155ca0 !important;
-}
-body.website-services-page .website-portfolio-feature,
-body.website-services-page .website-portfolio-swish-feature {
-  background: #ffffff !important;
-}
