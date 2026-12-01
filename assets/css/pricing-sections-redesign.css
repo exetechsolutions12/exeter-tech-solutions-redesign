@@ -686,3 +686,35 @@ body.pricing-page #main .pricing-category-heading .pricing-category-underline {
   height: 0 !important;
   background: none !important;
 }
+
+
+/* Match the individual pricing category panels to the outlined News cards. */
+body.pricing-page #main .pricing-layout > .pricing-category {
+  border: 2px solid #83d9ee !important;
+  border-radius: 24px !important;
+  background: #0d3453 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+body.pricing-page #main .pricing-category-heading,
+body.pricing-page #main .pricing-category-content,
+body.pricing-page #main .pricing-category-content > .pricing-row,
+body.pricing-page #main .pricing-row-copy,
+body.pricing-page #main .pricing-row-price {
+  background: transparent !important;
+}
+
+body.pricing-page #main .pricing-category-heading {
+  border-right: 1px solid rgba(131, 217, 238, .45) !important;
+}
+
+@media (max-width: 700px) {
+  body.pricing-page #main .pricing-layout > .pricing-category {
+    border-radius: 20px !important;
+  }
+  body.pricing-page #main .pricing-category-heading {
+    border-right: 0 !important;
+    border-bottom: 1px solid rgba(131, 217, 238, .45) !important;
+  }
+}
