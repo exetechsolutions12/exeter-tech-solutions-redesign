@@ -12627,3 +12627,53 @@ body.logo-design-page main > section.logo-portfolio-section .scouts-combined-car
   transform: scale(2.45) !important;
   transform-origin: center !important;
 }
+
+
+/* Homepage Recent News: show each source image in full rather than cropping it.
+   The promo graphics are designed artwork, so preserve their complete canvas. */
+.homepage-hero-grid .home-news-thumb {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 0 !important;
+  min-height: 300px !important;
+  overflow: hidden !important;
+  background: #ffffff !important;
+}
+.homepage-hero-grid .home-news-thumb img {
+  display: block !important;
+  width: 100% !important;
+  height: 300px !important;
+  min-height: 0 !important;
+  max-height: 300px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #ffffff !important;
+}
+@media (max-width: 1020px) {
+  .homepage-hero-grid .home-news-thumb {
+    min-height: 260px !important;
+  }
+  .homepage-hero-grid .home-news-thumb img {
+    height: 260px !important;
+    max-height: 260px !important;
+  }
+}
+@media (max-width: 700px) {
+  .homepage-hero-grid .home-news-thumb {
+    min-height: 190px !important;
+  }
+  .homepage-hero-grid .home-news-thumb img {
+    height: 190px !important;
+    max-height: 190px !important;
+  }
+}
+@media (max-width: 420px) {
+  .homepage-hero-grid .home-news-thumb {
+    min-height: 190px !important;
+  }
+  .homepage-hero-grid .home-news-thumb img {
+    height: 190px !important;
+    max-height: 190px !important;
+  }
+}
