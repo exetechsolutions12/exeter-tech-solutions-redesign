@@ -1212,3 +1212,106 @@
 .website-services-page .website-care-stacked-layout .website-care-section-copy > .website-care-section-price {
   margin: 0 0 16px !important;
 }
+
+/* Portfolio readability and sizing: shared across every website project. */
+.website-services-page .website-portfolio-section > .container {
+  width: min(1480px, calc(100% - 56px)) !important;
+  max-width: 1480px !important;
+}
+.website-services-page .website-portfolio-grid {
+  width: 100% !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 30px !important;
+  align-items: stretch !important;
+}
+.website-services-page .website-portfolio-card,
+.website-services-page .website-portfolio-feature,
+.website-services-page .website-portfolio-swish-feature {
+  background: #ffffff !important;
+  color: #172b45 !important;
+}
+.website-services-page .website-portfolio-card-content {
+  padding: 28px 30px 22px !important;
+  gap: 18px !important;
+}
+.website-services-page .website-portfolio-card h3,
+.website-services-page .website-portfolio-card h4,
+.website-services-page .website-portfolio-homepage-feature h4,
+.website-services-page .website-portfolio-feature h4,
+.website-services-page .website-portfolio-swish-feature h4 {
+  color: #12345a !important;
+}
+.website-services-page .website-portfolio-card h3 {
+  font-size: 1.5rem !important;
+  line-height: 1.3 !important;
+}
+.website-services-page .website-portfolio-card p,
+.website-services-page .website-portfolio-homepage-feature p,
+.website-services-page .website-portfolio-feature p,
+.website-services-page .website-portfolio-swish-feature-content p {
+  color: #34465c !important;
+  font-size: 1rem !important;
+  line-height: 1.65 !important;
+}
+.website-services-page .website-portfolio-homepage-feature h4,
+.website-services-page .website-portfolio-feature h4,
+.website-services-page .website-portfolio-swish-feature h4 {
+  font-size: 1.05rem !important;
+  line-height: 1.4 !important;
+}
+.website-services-page .website-portfolio-case-study {
+  padding: 0 30px 30px !important;
+}
+.website-services-page .website-portfolio-homepage-feature {
+  gap: 14px !important;
+  padding-bottom: 22px !important;
+}
+.website-services-page .website-portfolio-feature-grid,
+.website-services-page .website-portfolio-swish-extra-features {
+  gap: 18px !important;
+}
+.website-services-page .website-portfolio-feature-content,
+.website-services-page .website-portfolio-swish-feature-content {
+  padding: 18px !important;
+}
+.website-services-page .website-portfolio-feature,
+.website-services-page .website-portfolio-swish-feature {
+  border-color: #cbd8e6 !important;
+  border-radius: 12px !important;
+}
+.website-services-page .website-portfolio-features span {
+  background: #edf4fb !important;
+  border-color: #c7d8eb !important;
+  color: #23486f !important;
+  font-size: .9rem !important;
+  padding: 8px 12px !important;
+}
+.website-services-page .website-portfolio-card a {
+  color: #155ca0 !important;
+  font-size: 1rem !important;
+}
+@media (max-width: 800px) {
+  .website-services-page .website-portfolio-section > .container {
+    width: calc(100% - 36px) !important;
+  }
+  .website-services-page .website-portfolio-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 680px !important;
+    margin: 0 auto !important;
+  }
+}
+@media (max-width: 560px) {
+  .website-services-page .website-portfolio-card-content {
+    padding: 22px 20px 18px !important;
+  }
+  .website-services-page .website-portfolio-case-study,
+  .website-services-page .website-portfolio-swish-extra-features {
+    padding-right: 20px !important;
+    padding-left: 20px !important;
+  }
+  .website-services-page .website-portfolio-feature-grid,
+  .website-services-page .website-portfolio-swish-extra-features {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
