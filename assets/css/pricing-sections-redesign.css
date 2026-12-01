@@ -718,3 +718,14 @@ body.pricing-page #main .pricing-category-heading {
     border-bottom: 1px solid rgba(131, 217, 238, .45) !important;
   }
 }
+
+
+/* Remove inherited editable-field shading inside each pricing card.
+   Keep the card's navy panel background, border and layout unchanged. */
+body.pricing-page #main .pricing-category-heading *,
+body.pricing-page #main .pricing-category-content *,
+body.pricing-page #main .pricing-category-content *::before,
+body.pricing-page #main .pricing-category-content *::after {
+  background-color: transparent !important;
+  background-image: none !important;
+}
