@@ -522,3 +522,10 @@
     font-size: 1.02rem !important;
   }
 }
+
+
+/* Keep the chronological news feed in one column so every post follows its date order. */
+.news-page .news-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 0 !important;
+}
