@@ -12766,3 +12766,16 @@ main a:not(.btn):not(.pill) {
     font-size: 1rem !important;
   }
 }
+
+
+/* Standardise descriptive paragraph text across the website to match the About page experience paragraph. */
+html body main p {
+  font-size: 1.03rem !important;
+  line-height: 1.75 !important;
+}
+@media (max-width: 600px) {
+  html body main p {
+    font-size: 1rem !important;
+    line-height: 1.7 !important;
+  }
+}
