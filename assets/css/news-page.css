@@ -593,3 +593,45 @@
   margin-bottom: 0 !important;
 }
 
+
+
+/* Fix excessive vertical gaps between side-by-side news posts.
+   The previous 30-row image span created many empty implicit grid rows.
+   Position the image independently so each article ends with its content. */
+.news-page .news-grid .news-card:has(> .news-card-image) {
+  display: block !important;
+  position: relative !important;
+  min-height: 0 !important;
+  padding-right: 45% !important;
+  padding-bottom: 30px !important;
+}
+.news-page .news-grid .news-card:has(> .news-card-image) > time,
+.news-page .news-grid .news-card:has(> .news-card-image) > h2,
+.news-page .news-grid .news-card:has(> .news-card-image) > p,
+.news-page .news-grid .news-card:has(> .news-card-image) > .button-row {
+  width: 100%;
+}
+.news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
+  position: absolute !important;
+  top: 30px;
+  right: 0;
+  width: 40% !important;
+  max-width: 40% !important;
+  max-height: 420px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  margin: 0 !important;
+}
+@media (max-width: 820px) {
+  .news-page .news-grid .news-card:has(> .news-card-image) {
+    padding-right: 0 !important;
+  }
+  .news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
+    position: static !important;
+    display: block !important;
+    width: min(100%, 560px) !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    margin: 18px auto 0 !important;
+  }
+}
