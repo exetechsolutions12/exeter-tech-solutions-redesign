@@ -1503,3 +1503,32 @@
   outline: 0 !important;
   border-radius: 0 !important;
 }
+
+
+/* Final override: remove the dark editable-text tiles from the Recent Work card.
+   The rounded article panel remains; all copy and list items sit directly on it. */
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy *,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom *,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-highlights,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-highlights * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy *::before,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-copy *::after,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom *::before,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-feature-bottom *::after,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-highlights *::before,
+.news-page .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same .news-highlights *::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
