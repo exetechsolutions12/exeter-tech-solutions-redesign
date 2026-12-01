@@ -1651,3 +1651,46 @@
     border-radius: 20px !important;
   }
 }
+
+
+/* Final parity pass: text-only articles must use the exact same card
+   treatment as the image-led articles above them. */
+.news-page main > .section.soft .container > .news-grid > article.news-card,
+.news-page main > .section.soft .container > .news-grid > article.news-card.editable {
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 36px 44px !important;
+  border: 2px solid #8DE4FB !important;
+  border-radius: 24px !important;
+  background: #0d3453 !important;
+  background-color: #0d3453 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #f4f8ff !important;
+  overflow: hidden !important;
+}
+.news-page main > .section.soft .container > .news-grid > article.news-card > *,
+.news-page main > .section.soft .container > .news-grid > article.news-card > *::before,
+.news-page main > .section.soft .container > .news-grid > article.news-card > *::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.news-page main > .section.soft .container > .news-grid > article.news-card h2 {
+  color: #ffffff !important;
+}
+.news-page main > .section.soft .container > .news-grid > article.news-card p {
+  color: rgba(239,246,255,.88) !important;
+}
+@media (max-width: 620px) {
+  .news-page main > .section.soft .container > .news-grid > article.news-card,
+  .news-page main > .section.soft .container > .news-grid > article.news-card.editable {
+    padding: 20px !important;
+    border-radius: 20px !important;
+  }
+}
