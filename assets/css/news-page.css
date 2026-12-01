@@ -783,3 +783,52 @@
     justify-self: center !important;
   }
 }
+
+
+/* Standardise the image treatment across every News article.
+   Keep each image in the same right-hand column and the same visual frame,
+   preserving its full image without cropping and centring it beside the copy. */
+.news-page .news-grid > .news-feature:not(.news-feature-no-image) {
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr) !important;
+  align-items: center !important;
+  column-gap: clamp(28px, 4vw, 56px) !important;
+}
+
+.news-page .news-grid > .news-feature:not(.news-feature-no-image) > img,
+.news-page #news-christmas-gift-cards-featured .news-gift-image,
+.news-page #news-no-two-technology-visits-are-ever-quite-the-same .news-local-update-image {
+  display: block !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  align-self: center !important;
+  justify-self: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 360px !important;
+  max-height: 360px !important;
+  min-width: 0 !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 !important;
+  border-radius: 14px !important;
+  transform: none !important;
+}
+
+@media (max-width: 820px) {
+  .news-page .news-grid > .news-feature:not(.news-feature-no-image) {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 20px !important;
+  }
+
+  .news-page .news-grid > .news-feature:not(.news-feature-no-image) > img,
+  .news-page #news-christmas-gift-cards-featured .news-gift-image,
+  .news-page #news-no-two-technology-visits-are-ever-quite-the-same .news-local-update-image {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: min(100%, 560px) !important;
+    height: 360px !important;
+    max-height: 360px !important;
+    justify-self: center !important;
+    margin: 0 auto !important;
+  }
+}
