@@ -1331,3 +1331,27 @@
     max-height: 380px !important;
   }
 }
+
+
+/* Individual News sections: rounded cards with the requested sky-blue border. */
+.news-page .news-grid > article.news-feature,
+.news-page .news-grid > article.news-card {
+  box-sizing: border-box !important;
+  border: 2px solid #8DE4FB !important;
+  border-radius: 24px !important;
+  padding: 28px !important;
+  margin: 0 !important;
+  background: rgba(255, 255, 255, 0.025) !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+.news-page .news-grid {
+  gap: 24px !important;
+}
+@media (max-width: 620px) {
+  .news-page .news-grid > article.news-feature,
+  .news-page .news-grid > article.news-card {
+    padding: 20px !important;
+    border-radius: 20px !important;
+  }
+}
