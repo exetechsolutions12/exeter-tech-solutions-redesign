@@ -1314,3 +1314,50 @@
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+
+/* Correct the actual portfolio copy surfaces: remove inherited navy blocks
+   from headings, paragraphs and links, and keep every copy panel white. */
+body.website-services-page .website-portfolio-card-content,
+body.website-services-page .website-portfolio-case-study,
+body.website-services-page .website-portfolio-homepage-feature,
+body.website-services-page .website-portfolio-feature-content,
+body.website-services-page .website-portfolio-swish-feature-content,
+body.website-services-page .website-portfolio-swish-homepage-feature {
+  background: #ffffff !important;
+  color: #26384d !important;
+}
+body.website-services-page .website-portfolio-card h3,
+body.website-services-page .website-portfolio-card h4,
+body.website-services-page .website-portfolio-card p,
+body.website-services-page .website-portfolio-card a,
+body.website-services-page .website-portfolio-homepage-feature h4,
+body.website-services-page .website-portfolio-homepage-feature p,
+body.website-services-page .website-portfolio-feature-content h4,
+body.website-services-page .website-portfolio-feature-content p,
+body.website-services-page .website-portfolio-swish-feature-content h4,
+body.website-services-page .website-portfolio-swish-feature-content p,
+body.website-services-page .website-portfolio-swish-homepage-feature h4,
+body.website-services-page .website-portfolio-swish-homepage-feature p {
+  background: transparent !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+body.website-services-page .website-portfolio-card h3,
+body.website-services-page .website-portfolio-card h4,
+body.website-services-page .website-portfolio-homepage-feature h4,
+body.website-services-page .website-portfolio-feature-content h4,
+body.website-services-page .website-portfolio-swish-feature-content h4,
+body.website-services-page .website-portfolio-swish-homepage-feature h4 {
+  color: #12345a !important;
+}
+body.website-services-page .website-portfolio-card p,
+body.website-services-page .website-portfolio-homepage-feature p,
+body.website-services-page .website-portfolio-feature-content p,
+body.website-services-page .website-portfolio-swish-feature-content p,
+body.website-services-page .website-portfolio-swish-homepage-feature p {
+  color: #40536a !important;
+}
+body.website-services-page .website-portfolio-card a {
+  color: #155ca0 !important;
+}
