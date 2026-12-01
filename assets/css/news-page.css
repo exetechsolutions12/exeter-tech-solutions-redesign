@@ -1007,3 +1007,64 @@
     justify-self: center !important;
   }
 }
+
+
+/* FINAL OVERRIDE — consistent, larger rounded photos on every News post.
+   Kept at the end of the stylesheet to take precedence over legacy article rules. */
+.news-page .news-grid > article.news-feature:not(.news-feature-no-image) {
+  grid-template-columns: minmax(0, 1fr) minmax(440px, 1fr) !important;
+  align-items: center !important;
+  column-gap: clamp(28px, 3vw, 44px) !important;
+}
+.news-page .news-grid > article.news-feature:not(.news-feature-no-image) > img,
+.news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-feature-image,
+.news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-gift-image,
+.news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-local-update-image {
+  display: block !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 480px !important;
+  min-height: 480px !important;
+  max-height: 480px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 26px !important;
+  clip-path: inset(0 round 26px) !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  align-self: center !important;
+  justify-self: stretch !important;
+}
+.news-page .news-grid > article.news-feature.news-feature-no-image {
+  display: block !important;
+}
+@media (max-width: 900px) {
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 20px !important;
+  }
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > img,
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-feature-image,
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-gift-image,
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-local-update-image {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+    width: min(100%, 600px) !important;
+    height: 440px !important;
+    min-height: 440px !important;
+    max-height: 440px !important;
+    justify-self: center !important;
+  }
+}
+@media (max-width: 520px) {
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > img,
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-feature-image,
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-gift-image,
+  .news-page .news-grid > article.news-feature:not(.news-feature-no-image) > .news-local-update-image {
+    height: 360px !important;
+    min-height: 360px !important;
+    max-height: 360px !important;
+  }
+}
