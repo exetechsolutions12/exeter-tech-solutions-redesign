@@ -12677,3 +12677,26 @@ body.logo-design-page main > section.logo-portfolio-section .scouts-combined-car
     max-height: 190px !important;
   }
 }
+
+
+/* Site-wide eyebrow labels: consistent cyan outlined pill, matching "THE DIFFERENCE". */
+main .eyebrow,
+main [class~="eyebrow"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  max-width: max-content !important;
+  padding: 12px 28px !important;
+  border: 2px solid #56b4ce !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  color: #83d9ee !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: clamp(1rem, 1.35vw, 1.25rem) !important;
+  font-weight: 600 !important;
+  letter-spacing: .12em !important;
+  line-height: 1.25 !important;
+  text-transform: uppercase !important;
+  box-shadow: none !important;
+}
