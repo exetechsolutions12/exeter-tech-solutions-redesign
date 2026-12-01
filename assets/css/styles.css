@@ -12812,19 +12812,19 @@ html body main .lead {
 
 
 
-/* Site-wide CTA buttons: match the cyan-outlined pill shown on the News page. */
+/* Site-wide CTA buttons: use the outlined / filled cyan-blue pill styles.
+   Keep ordinary text links untouched and preserve compact navigation sizing. */
 html body .btn,
 html body a.btn,
 html body button.btn,
-html body input.btn,
-html body .button {
+html body input.btn {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
   box-sizing: border-box !important;
-  min-height: 108px !important;
-  padding: 24px 48px !important;
-  border: 4px solid #83d9ee !important;
+  min-height: 58px !important;
+  padding: 15px 30px !important;
+  border: 3px solid #83d9ee !important;
   border-radius: 999px !important;
   background: transparent !important;
   background-color: transparent !important;
@@ -12832,7 +12832,7 @@ html body .button {
   color: #ffffff !important;
   -webkit-text-fill-color: #ffffff !important;
   font-family: 'Segoe UI', Arial, sans-serif !important;
-  font-size: clamp(1.25rem, 2.2vw, 1.9rem) !important;
+  font-size: 1.1rem !important;
   font-weight: 700 !important;
   line-height: 1.15 !important;
   text-align: center !important;
@@ -12841,11 +12841,19 @@ html body .button {
   box-shadow: none !important;
   transition: background-color .2s ease, border-color .2s ease, color .2s ease !important;
 }
+html body .btn.secondary,
+html body a.btn.secondary,
+html body button.btn.secondary {
+  border-color: #286fae !important;
+  background: #286fae !important;
+  background-color: #286fae !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
 html body .btn:hover,
 html body a.btn:hover,
 html body button.btn:hover,
-html body input.btn:hover,
-html body .button:hover {
+html body input.btn:hover {
   background: rgba(131, 217, 238, .12) !important;
   background-color: rgba(131, 217, 238, .12) !important;
   border-color: #a2eaff !important;
@@ -12854,49 +12862,45 @@ html body .button:hover {
   transform: none !important;
   box-shadow: none !important;
 }
+html body .btn.secondary:hover,
+html body a.btn.secondary:hover,
+html body button.btn.secondary:hover {
+  border-color: #3584c9 !important;
+  background: #3584c9 !important;
+  background-color: #3584c9 !important;
+}
+html body .nav-links .btn,
+html body .nav-links a.btn {
+  min-height: 44px !important;
+  padding: 11px 20px !important;
+  border-width: 2px !important;
+  font-size: .95rem !important;
+}
+html body .hero-actions .btn,
+html body .hero-actions a.btn {
+  min-height: 94px !important;
+  padding: 22px 44px !important;
+  font-size: clamp(1.2rem, 2vw, 1.65rem) !important;
+}
 @media (max-width: 700px) {
   html body .btn,
   html body a.btn,
   html body button.btn,
-  html body input.btn,
-  html body .button {
-    min-height: 76px !important;
-    padding: 18px 30px !important;
-    border-width: 3px !important;
-    font-size: 1.25rem !important;
+  html body input.btn {
+    min-height: 52px !important;
+    padding: 13px 24px !important;
+    border-width: 2.5px !important;
+    font-size: 1rem !important;
   }
-}
-
-
-
-/* Homepage "How I can help" label: use the same large cyan-outlined pill
-   treatment as the site CTA buttons, rather than the smaller eyebrow style. */
-html body main #support-options .section-title > .eyebrow {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  box-sizing: border-box !important;
-  min-height: 108px !important;
-  padding: 24px 48px !important;
-  border: 4px solid #83d9ee !important;
-  border-radius: 999px !important;
-  background: transparent !important;
-  background-color: transparent !important;
-  color: #ffffff !important;
-  -webkit-text-fill-color: #ffffff !important;
-  font-family: 'Segoe UI', Arial, sans-serif !important;
-  font-size: clamp(1.25rem, 2.2vw, 1.9rem) !important;
-  font-weight: 700 !important;
-  letter-spacing: 0 !important;
-  line-height: 1.15 !important;
-  text-transform: none !important;
-  box-shadow: none !important;
-}
-@media (max-width: 700px) {
-  html body main #support-options .section-title > .eyebrow {
+  html body .nav-links .btn,
+  html body .nav-links a.btn {
+    min-height: 44px !important;
+    padding: 10px 18px !important;
+  }
+  html body .hero-actions .btn,
+  html body .hero-actions a.btn {
     min-height: 76px !important;
     padding: 18px 30px !important;
-    border-width: 3px !important;
-    font-size: 1.25rem !important;
+    font-size: 1.2rem !important;
   }
 }
