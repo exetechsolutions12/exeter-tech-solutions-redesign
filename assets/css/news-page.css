@@ -1246,3 +1246,33 @@
     max-height: 400px !important;
   }
 }
+
+
+/* Slightly reduce only the Digital Confidence article image. */
+.news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > img {
+  width: 100% !important;
+  max-width: 460px !important;
+  height: 460px !important;
+  min-height: 460px !important;
+  max-height: 460px !important;
+  object-fit: contain !important;
+  justify-self: center !important;
+  border-radius: 26px !important;
+  clip-path: inset(0 round 26px) !important;
+}
+@media (max-width: 900px) {
+  .news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > img {
+    width: min(100%, 500px) !important;
+    max-width: 500px !important;
+    height: 460px !important;
+    min-height: 460px !important;
+    max-height: 460px !important;
+  }
+}
+@media (max-width: 520px) {
+  .news-page .news-grid > article#news-first-smartphone-at-80-digital-confidence-visits > img {
+    height: 380px !important;
+    min-height: 380px !important;
+    max-height: 380px !important;
+  }
+}
