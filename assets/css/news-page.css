@@ -1567,3 +1567,44 @@
   background-image: none !important;
   box-shadow: none !important;
 }
+
+
+/* Restore the normal site button styling after clearing editable text tiles.
+   Buttons carry the .editable class in the CMS, but must remain buttons. */
+.news-page .news-grid > article.news-feature .button-row > a.btn,
+.news-page .news-grid > article.news-feature .button-row > a.btn.editable {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 13px 24px !important;
+  border: 1px solid #2563eb !important;
+  border-radius: 10px !important;
+  background: #2563eb !important;
+  background-color: #2563eb !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 750 !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, .20) !important;
+  opacity: 1 !important;
+}
+
+.news-page .news-grid > article.news-feature .button-row > a.btn.secondary,
+.news-page .news-grid > article.news-feature .button-row > a.btn.secondary.editable {
+  border: 1px solid #2563eb !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.news-page .news-grid > article.news-feature .button-row > a.btn:hover {
+  background: #1d4ed8 !important;
+  background-color: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
