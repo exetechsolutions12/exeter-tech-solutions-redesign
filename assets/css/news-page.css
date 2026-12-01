@@ -1356,3 +1356,33 @@
     border-radius: 20px !important;
   }
 }
+
+/* Remove the unwanted dark inset panels behind article copy and photographs.
+   Keep the article card itself and its blue outline unchanged. */
+.news-page .news-grid > article.news-feature > .news-feature-copy,
+.news-page .news-grid > article.news-feature > img,
+.news-page .news-grid > article.news-feature > .news-feature-image,
+.news-page .news-grid > article.news-feature > .news-gift-image,
+.news-page .news-grid > article.news-feature > .news-local-update-image,
+.news-page .news-grid > article.news-card > * {
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+.news-page .news-grid > article.news-feature > .news-feature-copy {
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+}
+.news-page .news-grid > article.news-feature > img,
+.news-page .news-grid > article.news-feature > .news-feature-image,
+.news-page .news-grid > article.news-feature > .news-gift-image,
+.news-page .news-grid > article.news-feature > .news-local-update-image {
+  outline: 0 !important;
+}
+.news-page .news-grid > article.news-feature > .news-feature-copy::before,
+.news-page .news-grid > article.news-feature > .news-feature-copy::after {
+  content: none !important;
+  display: none !important;
+}
