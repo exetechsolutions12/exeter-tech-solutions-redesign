@@ -12753,3 +12753,16 @@ html body main .section-heading {
   line-height: 1.02 !important;
   letter-spacing: -.06em !important;
 }
+
+
+/* Make small in-content links easier to read and tap, without changing navigation or buttons. */
+main a:not(.btn):not(.pill) {
+  font-size: 1.05rem !important;
+  font-weight: 650;
+  line-height: 1.45;
+}
+@media (max-width: 600px) {
+  main a:not(.btn):not(.pill) {
+    font-size: 1rem !important;
+  }
+}
