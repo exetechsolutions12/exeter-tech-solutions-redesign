@@ -1361,3 +1361,41 @@ body.website-services-page .website-portfolio-swish-homepage-feature p {
 body.website-services-page .website-portfolio-card a {
   color: #155ca0 !important;
 }
+
+
+/* Final reset: remove inherited navy fills from every element inside portfolio cards. */
+body.website-services-page .website-portfolio-section .website-portfolio-card * {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-card {
+  background: #ffffff !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-feature,
+body.website-services-page .website-portfolio-section .website-portfolio-swish-feature {
+  background: #ffffff !important;
+  border: 1px solid #cbd8e6 !important;
+  box-shadow: none !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-number {
+  background: #2874ad !important;
+  color: #ffffff !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-features span {
+  background: #edf4fb !important;
+  color: #23486f !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-card h3,
+body.website-services-page .website-portfolio-section .website-portfolio-card h4 {
+  color: #12345a !important;
+  -webkit-text-fill-color: #12345a !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-card p {
+  color: #40536a !important;
+  -webkit-text-fill-color: #40536a !important;
+}
+body.website-services-page .website-portfolio-section .website-portfolio-card a {
+  color: #155ca0 !important;
+  -webkit-text-fill-color: #155ca0 !important;
+}
