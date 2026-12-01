@@ -635,3 +635,16 @@
     margin: 18px auto 0 !important;
   }
 }
+
+
+/* Vertically centre each news image alongside its article copy. */
+.news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
+  top: 50% !important;
+  transform: translateY(-50%);
+}
+@media (max-width: 820px) {
+  .news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
+    top: auto !important;
+    transform: none !important;
+  }
+}
