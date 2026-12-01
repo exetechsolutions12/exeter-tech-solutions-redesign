@@ -12779,3 +12779,33 @@ html body main p {
     line-height: 1.7 !important;
   }
 }
+
+
+/* Supporting introductory copy: use the same size and line spacing as the
+   introductory sentence on the Services page. */
+html body main .services-options-heading > p,
+html body main .section-heading > p,
+html body main .section-title > p,
+html body main .section-intro,
+html body main .section-lead,
+html body main .page-intro,
+html body main .intro-text,
+html body main .supporting-text,
+html body main .lead {
+  font-size: 1.03rem !important;
+  line-height: 1.75 !important;
+}
+@media (max-width: 600px) {
+  html body main .services-options-heading > p,
+  html body main .section-heading > p,
+  html body main .section-title > p,
+  html body main .section-intro,
+  html body main .section-lead,
+  html body main .page-intro,
+  html body main .intro-text,
+  html body main .supporting-text,
+  html body main .lead {
+    font-size: 1rem !important;
+    line-height: 1.7 !important;
+  }
+}
