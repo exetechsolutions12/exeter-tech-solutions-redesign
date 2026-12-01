@@ -729,3 +729,223 @@ body.pricing-page #main .pricing-category-content *::after {
   background-color: transparent !important;
   background-image: none !important;
 }
+
+
+/* Refined pricing cards: clear category header, balanced service rows,
+   and a consistent price / enquiry column. */
+body.pricing-page #main .pricing-layout {
+  display: grid !important;
+  gap: 24px !important;
+}
+
+body.pricing-page #main .pricing-layout > .pricing-category {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: auto 1fr !important;
+  align-items: stretch !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  border: 1.5px solid #83d9ee !important;
+  border-radius: 22px !important;
+  background: #0d3453 !important;
+  box-shadow: 0 10px 28px rgba(0, 12, 28, .12) !important;
+}
+
+body.pricing-page #main .pricing-category-heading {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 18px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 22px 28px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(131, 217, 238, .42) !important;
+  background: rgba(131, 217, 238, .045) !important;
+}
+
+body.pricing-page #main .pricing-category-heading .pricing-category-icon {
+  flex: 0 0 58px !important;
+  width: 58px !important;
+  height: 58px !important;
+  padding: 12px !important;
+  box-sizing: border-box !important;
+  border-radius: 15px !important;
+  background: #83d9ee !important;
+  color: #073052 !important;
+}
+
+body.pricing-page #main .pricing-category-heading h2 {
+  margin: 0 !important;
+  color: #f5fbff !important;
+  font-size: clamp(1.45rem, 2vw, 1.8rem) !important;
+  line-height: 1.18 !important;
+  letter-spacing: -.025em !important;
+}
+
+body.pricing-page #main .pricing-category-heading .pricing-category-underline {
+  display: none !important;
+}
+
+body.pricing-page #main .pricing-category-content {
+  display: grid !important;
+  grid-auto-flow: row !important;
+  grid-auto-rows: auto !important;
+  align-content: stretch !important;
+  min-width: 0 !important;
+  padding: 0 28px !important;
+  background: transparent !important;
+}
+
+body.pricing-page #main .pricing-category-content > .pricing-row {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 150px !important;
+  grid-template-rows: auto auto !important;
+  grid-template-areas: "copy price" "copy button" !important;
+  align-items: center !important;
+  align-content: center !important;
+  column-gap: 32px !important;
+  row-gap: 10px !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 132px !important;
+  margin: 0 !important;
+  padding: 24px 0 !important;
+  box-sizing: border-box !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+body.pricing-page #main .pricing-category-content > .pricing-row:not(:last-child)::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  height: 1px !important;
+  background: rgba(131, 217, 238, .32) !important;
+  pointer-events: none !important;
+}
+
+body.pricing-page #main .pricing-row-copy {
+  grid-area: copy !important;
+  align-self: center !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+body.pricing-page #main .pricing-row-copy h3 {
+  margin: 0 0 8px !important;
+  color: #f5fbff !important;
+  font-size: clamp(1.2rem, 1.55vw, 1.45rem) !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+}
+
+body.pricing-page #main .pricing-row-copy h3 a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+body.pricing-page #main .pricing-row-copy p {
+  margin: 0 !important;
+  color: rgba(240, 248, 255, .9) !important;
+  font-size: .94rem !important;
+  line-height: 1.58 !important;
+  background: transparent !important;
+}
+
+body.pricing-page #main .pricing-row-copy p + p {
+  margin-top: 8px !important;
+}
+
+body.pricing-page #main .pricing-row-price {
+  grid-area: price !important;
+  align-self: end !important;
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #43d8e7 !important;
+  font-size: clamp(1.55rem, 2vw, 1.9rem) !important;
+  line-height: 1.12 !important;
+  font-weight: 750 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+
+body.pricing-page #main .pricing-row-button,
+body.pricing-page #main .pricing-row > .btn {
+  grid-area: button !important;
+  justify-self: center !important;
+  align-self: start !important;
+  width: 126px !important;
+  min-width: 126px !important;
+  min-height: 44px !important;
+  margin: 0 !important;
+  border-radius: 10px !important;
+}
+
+/* Mobile: keep the category header compact and stack each service neatly. */
+@media (max-width: 700px) {
+  body.pricing-page #main .pricing-layout {
+    gap: 18px !important;
+  }
+  body.pricing-page #main .pricing-layout > .pricing-category {
+    border-radius: 18px !important;
+  }
+  body.pricing-page #main .pricing-category-heading {
+    gap: 14px !important;
+    padding: 18px 20px !important;
+  }
+  body.pricing-page #main .pricing-category-heading .pricing-category-icon {
+    flex-basis: 52px !important;
+    width: 52px !important;
+    height: 52px !important;
+  }
+  body.pricing-page #main .pricing-category-content {
+    padding: 0 20px !important;
+  }
+  body.pricing-page #main .pricing-category-content > .pricing-row {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: auto auto !important;
+    grid-template-areas: "copy copy" "price button" !important;
+    column-gap: 12px !important;
+    row-gap: 12px !important;
+    min-height: 0 !important;
+    padding: 20px 0 !important;
+  }
+  body.pricing-page #main .pricing-row-price {
+    justify-content: flex-start !important;
+    width: auto !important;
+    font-size: 1.55rem !important;
+    text-align: left !important;
+  }
+  body.pricing-page #main .pricing-row-button,
+  body.pricing-page #main .pricing-row > .btn {
+    justify-self: end !important;
+    width: 116px !important;
+    min-width: 116px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  body.pricing-page #main .pricing-category-heading {
+    padding: 16px !important;
+  }
+  body.pricing-page #main .pricing-category-content {
+    padding: 0 16px !important;
+  }
+  body.pricing-page #main .pricing-row-copy p {
+    font-size: .9rem !important;
+  }
+}
