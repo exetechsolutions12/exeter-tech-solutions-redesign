@@ -619,6 +619,20 @@
     </div>
   </footer>
 
+  <script>
+    // Always display News articles in descending publication-date order.
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll(".news-page .news-grid, main .news-grid").forEach(function (feed) {
+        Array.from(feed.querySelectorAll(":scope > article")).sort(function (a, b) {
+          const dateA = a.querySelector("time[datetime]")?.getAttribute("datetime") || "";
+          const dateB = b.querySelector("time[datetime]")?.getAttribute("datetime") || "";
+          return dateB.localeCompare(dateA);
+        }).forEach(function (article) {
+          feed.appendChild(article);
+        });
+      });
+    });
+  </script>
   <script src="assets/js/main.js?v=3"></script>
   <script src="assets/js/home-recent-news.js?v=1" defer></script>
 </body>
