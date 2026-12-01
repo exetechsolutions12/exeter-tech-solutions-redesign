@@ -725,3 +725,61 @@
     justify-self: center !important;
   }
 }
+
+
+/* Consistent editorial layout for the newest News posts.
+   Posts with a photo use a full-size right column; text-only posts span the feed. */
+.news-page .news-grid > .news-feature {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr) !important;
+  align-items: center !important;
+  column-gap: clamp(28px, 4vw, 56px) !important;
+  row-gap: 0 !important;
+  width: 100% !important;
+}
+.news-page .news-grid > .news-feature > .news-feature-copy {
+  grid-column: 1;
+  min-width: 0;
+}
+.news-page .news-grid > .news-feature > .news-feature-image {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center !important;
+  justify-self: stretch !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: 480px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 !important;
+}
+.news-page .news-grid > .news-feature.news-feature-no-image {
+  display: block !important;
+}
+.news-page .news-grid > .news-feature.news-feature-no-image > .news-feature-copy {
+  width: 100%;
+  max-width: 100%;
+}
+.news-page .news-grid > .news-feature.news-feature-no-image .news-highlights {
+  margin: 14px 0;
+}
+.news-page .news-grid > .news-feature.news-feature-no-image .news-highlights li {
+  margin-bottom: 4px;
+}
+@media (max-width: 820px) {
+  .news-page .news-grid > .news-feature {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 20px !important;
+  }
+  .news-page .news-grid > .news-feature > .news-feature-copy,
+  .news-page .news-grid > .news-feature > .news-feature-image {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+  .news-page .news-grid > .news-feature > .news-feature-image {
+    width: min(100%, 560px) !important;
+    justify-self: center !important;
+  }
+}
