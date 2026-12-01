@@ -12700,3 +12700,42 @@ main [class~="eyebrow"] {
   text-transform: uppercase !important;
   box-shadow: none !important;
 }
+
+
+/* Final override: force every section eyebrow to identical typography and pill dimensions.
+   Repeated class selectors intentionally outrank older page-specific eyebrow rules. */
+html body main .eyebrow.eyebrow.eyebrow.eyebrow.eyebrow,
+html body main [class~="eyebrow"][class~="eyebrow"][class~="eyebrow"][class~="eyebrow"] {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  max-width: max-content !important;
+  min-height: 0 !important;
+  margin-top: 0 !important;
+  padding: 12px 28px !important;
+  border: 2px solid #56b4ce !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: #83d9ee !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 22px !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  letter-spacing: 2.6px !important;
+  line-height: 1.25 !important;
+  text-transform: uppercase !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+html body main .eyebrow.eyebrow.eyebrow.eyebrow.eyebrow *,
+html body main [class~="eyebrow"][class~="eyebrow"][class~="eyebrow"][class~="eyebrow"] * {
+  font-family: 'Poppins', sans-serif !important;
+  font-size: inherit !important;
+  font-weight: 600 !important;
+  letter-spacing: inherit !important;
+  line-height: inherit !important;
+  text-transform: uppercase !important;
+}
