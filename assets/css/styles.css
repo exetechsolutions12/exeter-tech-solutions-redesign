@@ -12739,3 +12739,17 @@ html body main [class~="eyebrow"][class~="eyebrow"][class~="eyebrow"][class~="ey
   line-height: inherit !important;
   text-transform: uppercase !important;
 }
+
+
+/* Main page and section headings: match the home-page hero heading typography. */
+html body main h1,
+html body main .section-title h2,
+html body main .page-title,
+html body main .page-heading,
+html body main .section-heading {
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: clamp(2.15rem, 4vw, 3.45rem) !important;
+  font-weight: 600 !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.06em !important;
+}
