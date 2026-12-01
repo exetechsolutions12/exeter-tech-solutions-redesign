@@ -648,3 +648,80 @@
     transform: none !important;
   }
 }
+
+
+/* Final News feed layout: compact article rhythm and true vertical centring. */
+.news-page .news-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  row-gap: 0 !important;
+  margin-top: 0 !important;
+}
+.news-page .news-grid > .news-card,
+.news-page .news-grid > .news-feature {
+  margin: 0 !important;
+  padding: 24px 0 !important;
+}
+.news-page .news-grid > .news-card:not(:first-child),
+.news-page .news-grid > .news-feature {
+  border-top: 1px solid rgba(131,217,238,.24) !important;
+}
+.news-page .news-grid .news-card p,
+.news-page .news-grid .news-feature p {
+  margin: 0 0 10px !important;
+  line-height: 1.65 !important;
+}
+.news-page .news-grid .news-card p:last-of-type,
+.news-page .news-grid .news-feature p:last-of-type {
+  margin-bottom: 0 !important;
+}
+.news-page .news-grid .news-card .button-row,
+.news-page .news-grid .news-feature .button-row {
+  margin-top: 14px !important;
+  padding-top: 0 !important;
+}
+
+/* Image articles use a real two-column grid, so the image is centred
+   against the complete text column and contributes to the article height. */
+.news-page .news-grid > .news-card:has(> .news-card-copy) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr) !important;
+  column-gap: clamp(28px, 4vw, 56px) !important;
+  align-items: center !important;
+  padding-right: 0 !important;
+  padding-bottom: 24px !important;
+}
+.news-page .news-grid > .news-card > .news-card-copy {
+  grid-column: 1;
+  min-width: 0;
+}
+.news-page .news-grid > .news-card > .news-card-image {
+  position: static !important;
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: 460px !important;
+  height: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+@media (max-width: 820px) {
+  .news-page .news-grid > .news-card:has(> .news-card-copy) {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 18px !important;
+  }
+  .news-page .news-grid > .news-card > .news-card-copy,
+  .news-page .news-grid > .news-card > .news-card-image {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+  .news-page .news-grid > .news-card > .news-card-image {
+    width: min(100%, 560px) !important;
+    justify-self: center !important;
+  }
+}
