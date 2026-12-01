@@ -531,46 +531,50 @@
 }
 
 
-/* Feature the 13 November Digital Confidence article like the gift-card story:
-   copy on the left and its image alongside it on the right. */
-.news-page #news-first-smartphone-at-80-digital-confidence-visits {
+
+/* Reusable side-by-side layout for every news post with an image.
+   Text stays on the left and the image sits to the right on desktop. */
+.news-page .news-grid .news-card:has(> .news-card-image) {
   display: grid !important;
-  grid-template-columns: minmax(0, 1.12fr) minmax(320px, .88fr);
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
   column-gap: clamp(28px, 4vw, 56px);
   row-gap: 12px;
   align-items: start;
 }
-.news-page #news-first-smartphone-at-80-digital-confidence-visits > time,
-.news-page #news-first-smartphone-at-80-digital-confidence-visits > h2,
-.news-page #news-first-smartphone-at-80-digital-confidence-visits > p,
-.news-page #news-first-smartphone-at-80-digital-confidence-visits > .button-row {
+.news-page .news-grid .news-card:has(> .news-card-image) > time,
+.news-page .news-grid .news-card:has(> .news-card-image) > h2,
+.news-page .news-grid .news-card:has(> .news-card-image) > p,
+.news-page .news-grid .news-card:has(> .news-card-image) > .button-row {
   grid-column: 1;
 }
-.news-page #news-first-smartphone-at-80-digital-confidence-visits > .news-card-image {
+.news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
   grid-column: 2;
-  grid-row: 1 / span 20;
-  align-self: center;
+  grid-row: 1 / span 30;
+  align-self: start;
+  justify-self: stretch;
+  display: block;
   width: 100% !important;
   max-width: none !important;
-  max-height: 500px;
+  max-height: 560px;
   height: auto;
   object-fit: contain;
+  object-position: top center;
   margin: 0 !important;
 }
 @media (max-width: 820px) {
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits {
+  .news-page .news-grid .news-card:has(> .news-card-image) {
     grid-template-columns: minmax(0, 1fr);
   }
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits > time,
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits > h2,
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits > p,
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits > .button-row,
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits > .news-card-image {
+  .news-page .news-grid .news-card:has(> .news-card-image) > time,
+  .news-page .news-grid .news-card:has(> .news-card-image) > h2,
+  .news-page .news-grid .news-card:has(> .news-card-image) > p,
+  .news-page .news-grid .news-card:has(> .news-card-image) > .button-row,
+  .news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
     grid-column: 1;
     grid-row: auto;
   }
-  .news-page #news-first-smartphone-at-80-digital-confidence-visits > .news-card-image {
-    max-width: 560px !important;
+  .news-page .news-grid .news-card:has(> .news-card-image) > .news-card-image {
+    width: min(100%, 560px) !important;
     justify-self: center;
   }
 }
