@@ -1532,3 +1532,38 @@
   background-color: transparent !important;
   box-shadow: none !important;
 }
+
+
+/* Site-wide News fix: the CMS adds a dark tile background to elements marked
+   .editable. Remove that treatment from every image-led News article, not
+   just the Recent Work post. Keep CTA buttons and the outer card untouched. */
+.news-page .news-grid > article.news-feature .editable,
+.news-page .news-grid > article.news-feature .news-feature-copy,
+.news-page .news-grid > article.news-feature .news-feature-copy > *,
+.news-page .news-grid > article.news-feature .news-feature-copy .editable,
+.news-page .news-grid > article.news-feature .news-feature-copy .editable *,
+.news-page .news-grid > article.news-feature .news-feature-bottom,
+.news-page .news-grid > article.news-feature .news-feature-bottom > p,
+.news-page .news-grid > article.news-feature .news-highlights,
+.news-page .news-grid > article.news-feature .news-highlights > li {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.news-page .news-grid > article.news-feature .editable::before,
+.news-page .news-grid > article.news-feature .editable::after,
+.news-page .news-grid > article.news-feature .news-feature-copy > *::before,
+.news-page .news-grid > article.news-feature .news-feature-copy > *::after,
+.news-page .news-grid > article.news-feature .news-highlights > li::before,
+.news-page .news-grid > article.news-feature .news-highlights > li::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
