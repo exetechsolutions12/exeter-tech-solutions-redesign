@@ -1462,3 +1462,97 @@ body.website-services-page .website-portfolio-section .website-portfolio-card a 
     font-size: 1.05rem !important;
   }
 }
+
+
+/* Website page typography and clean text surfaces. Remove dark highlight
+   blocks behind editable copy; the cards themselves retain their surfaces. */
+.website-services-page .website-pricing-section .website-price-option h2,
+.website-services-page .website-pricing-section .website-price-option .price,
+.website-services-page .website-pricing-section .website-price-option p {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Website Care and larger changes: increase supporting copy substantially. */
+.website-services-page .website-care-stacked-layout .website-care-section-copy > p {
+  font-size: clamp(1.12rem, 1.25vw, 1.22rem) !important;
+  line-height: 1.8 !important;
+  background: transparent !important;
+}
+.website-services-page .website-care-stacked-layout .website-care-larger-changes h3 {
+  font-size: clamp(1.2rem, 1.45vw, 1.35rem) !important;
+  line-height: 1.35 !important;
+  background: transparent !important;
+}
+.website-services-page .website-care-stacked-layout .website-care-larger-changes p {
+  font-size: clamp(1.12rem, 1.25vw, 1.22rem) !important;
+  line-height: 1.8 !important;
+  background: transparent !important;
+}
+
+/* Included setup and ownership sections: larger headings, list items and copy. */
+.website-services-page .website-care-stacked-layout .website-included-content h2 {
+  font-size: clamp(1.85rem, 2.5vw, 2.2rem) !important;
+  line-height: 1.25 !important;
+  background: transparent !important;
+}
+.website-services-page .website-care-stacked-layout .website-included-content .check-list li {
+  font-size: clamp(1.08rem, 1.15vw, 1.18rem) !important;
+  line-height: 1.6 !important;
+  background: transparent !important;
+}
+.website-services-page .website-care-stacked-layout .website-control-full h2 {
+  font-size: clamp(1.75rem, 2.3vw, 2.05rem) !important;
+  line-height: 1.25 !important;
+  background: transparent !important;
+}
+.website-services-page .website-care-stacked-layout .website-control-full p {
+  font-size: clamp(1.1rem, 1.2vw, 1.2rem) !important;
+  line-height: 1.75 !important;
+  background: transparent !important;
+}
+
+/* Portfolio heading group: centre all three elements and enlarge the intro. */
+.website-services-page .website-portfolio-section > .container > .section-title {
+  max-width: 100% !important;
+  margin: 0 auto 42px !important;
+  text-align: center !important;
+  align-items: center !important;
+}
+.website-services-page .website-portfolio-section > .container > .section-title > .eyebrow,
+.website-services-page .website-portfolio-section > .container > .section-title > h2,
+.website-services-page .website-portfolio-section > .container > .section-title > p {
+  display: block !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center !important;
+  background: transparent !important;
+}
+.website-services-page .website-portfolio-section > .container > .section-title > p {
+  max-width: 900px !important;
+  font-size: clamp(1.18rem, 1.4vw, 1.32rem) !important;
+  line-height: 1.75 !important;
+}
+@media (max-width: 760px) {
+  .website-services-page .website-care-stacked-layout .website-care-section-copy > p,
+  .website-services-page .website-care-stacked-layout .website-care-larger-changes p {
+    font-size: 1.06rem !important;
+    line-height: 1.7 !important;
+  }
+  .website-services-page .website-care-stacked-layout .website-care-larger-changes h3 {
+    font-size: 1.18rem !important;
+  }
+  .website-services-page .website-care-stacked-layout .website-included-content h2,
+  .website-services-page .website-care-stacked-layout .website-control-full h2 {
+    font-size: 1.65rem !important;
+  }
+  .website-services-page .website-care-stacked-layout .website-included-content .check-list li,
+  .website-services-page .website-care-stacked-layout .website-control-full p {
+    font-size: 1.05rem !important;
+    line-height: 1.65 !important;
+  }
+  .website-services-page .website-portfolio-section > .container > .section-title > p {
+    font-size: 1.08rem !important;
+  }
+}
