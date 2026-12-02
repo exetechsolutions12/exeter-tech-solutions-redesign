@@ -949,3 +949,45 @@ body.pricing-page #main .pricing-row > .btn {
     font-size: .9rem !important;
   }
 }
+
+
+
+/* Pricing page hierarchy and readable service descriptions. */
+body.pricing-page #main .pricing-category-heading h2 {
+  font-size: clamp(2rem, 2.5vw, 2.45rem) !important;
+  font-weight: 750 !important;
+  line-height: 1.08 !important;
+  letter-spacing: .025em !important;
+  text-transform: uppercase !important;
+}
+body.pricing-page #main .pricing-row-copy h3 {
+  font-size: clamp(1.45rem, 1.7vw, 1.7rem) !important;
+  line-height: 1.22 !important;
+}
+body.pricing-page #main .pricing-row-copy p {
+  font-size: 1.08rem !important;
+  line-height: 1.65 !important;
+}
+body.pricing-page #main .pricing-row-copy p + p {
+  margin-top: 10px !important;
+}
+body.pricing-page #main .pricing-row-price {
+  font-size: 1.25rem !important;
+}
+@media (max-width: 700px) {
+  body.pricing-page #main .pricing-category-heading h2 {
+    font-size: 1.8rem !important;
+  }
+  body.pricing-page #main .pricing-row-copy h3 {
+    font-size: 1.35rem !important;
+  }
+  body.pricing-page #main .pricing-row-copy p {
+    font-size: 1.02rem !important;
+    line-height: 1.6 !important;
+  }
+}
+@media (max-width: 420px) {
+  body.pricing-page #main .pricing-row-copy p {
+    font-size: 1rem !important;
+  }
+}
