@@ -2010,3 +2010,36 @@ html body .about-page .about-final-cta a.btn:hover {
   color: #031f38 !important;
   -webkit-text-fill-color: #031f38 !important;
 }
+
+
+/* ABOUT PAGE — mobile: align all three Difference card headings with their text. */
+@media screen and (max-width: 760px) {
+  html body.about-page main .about-difference .about-service-grid > .about-service-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+
+  html body.about-page main .about-difference .about-service-grid > .about-service-card > h3 {
+    display: block !important;
+    align-self: stretch !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 0 12px 0 !important;
+    padding: 0 !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+    transform: none !important;
+  }
+
+  html body.about-page main .about-difference .about-service-grid > .about-service-card > p {
+    display: block !important;
+    align-self: stretch !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+  }
+}
