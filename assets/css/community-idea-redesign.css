@@ -1349,3 +1349,91 @@ body.community-page .community-idea-cta > a.btn:hover {
     min-width: 0 !important;
   }
 }
+
+
+/* Final community CTA: use the supplied reference treatment — no icon,
+   cyan divider, copy on the left and a blue pill button on the right. */
+body.community-page main .community-idea-cta {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: clamp(28px, 4vw, 64px) !important;
+  width: 100% !important;
+  max-width: 1180px !important;
+  min-height: 0 !important;
+  padding: clamp(30px, 3.4vw, 52px) clamp(30px, 4vw, 64px) !important;
+  border: 2px solid #83d9ee !important;
+  border-radius: 24px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+body.community-page main .community-idea-cta .community-idea-cta-copy {
+  min-width: 0 !important;
+  padding: 0 0 0 clamp(28px, 3vw, 52px) !important;
+  border-left: 9px solid #83d9ee !important;
+  background: transparent !important;
+}
+body.community-page main .community-idea-cta .community-idea-cta-copy h2 {
+  margin: 0 0 12px !important;
+  font-size: clamp(2rem, 3.4vw, 3rem) !important;
+  line-height: 1.15 !important;
+}
+body.community-page main .community-idea-cta .community-idea-cta-copy p {
+  max-width: 900px !important;
+  margin: 0 !important;
+  font-size: clamp(1.1rem, 1.55vw, 1.4rem) !important;
+  line-height: 1.55 !important;
+}
+body.community-page main .community-idea-cta > a.btn {
+  display: inline-flex !important;
+  grid-column: auto !important;
+  justify-self: end !important;
+  align-self: center !important;
+  width: auto !important;
+  min-width: 250px !important;
+  max-width: max-content !important;
+  min-height: 70px !important;
+  padding: 20px 34px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #2563eb !important;
+  color: #fff !important;
+  font-size: 1.05rem !important;
+  font-weight: 750 !important;
+  line-height: 1.3 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, .22) !important;
+  transform: none !important;
+}
+body.community-page main .community-idea-cta > a.btn:hover {
+  background: #1d4ed8 !important;
+  color: #fff !important;
+  transform: translateY(-2px) !important;
+}
+@media (max-width: 900px) {
+  body.community-page main .community-idea-cta {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px !important;
+  }
+  body.community-page main .community-idea-cta > a.btn {
+    justify-self: start !important;
+  }
+}
+@media (max-width: 620px) {
+  body.community-page main .community-idea-cta {
+    padding: 26px 22px !important;
+  }
+  body.community-page main .community-idea-cta .community-idea-cta-copy {
+    padding-left: 20px !important;
+    border-left-width: 6px !important;
+  }
+  body.community-page main .community-idea-cta > a.btn {
+    justify-self: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    white-space: normal !important;
+  }
+}
