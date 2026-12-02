@@ -1257,3 +1257,33 @@ body.community-page main .community-idea-cta > a.btn:hover {
   color: #fff !important;
   border-color: #a0e7f5 !important;
 }
+
+
+/* Restore the standard primary button treatment used across the site.
+   The community CTA button should not have a page-specific navy override. */
+body.community-page main .community-idea-cta > a.btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  min-height: 0 !important;
+  padding: 13px 24px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #2563eb !important;
+  color: #fff !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: .95rem !important;
+  font-weight: 750 !important;
+  line-height: 1.4 !important;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, .28) !important;
+  text-decoration: none !important;
+  transform: none !important;
+}
+body.community-page main .community-idea-cta > a.btn:hover {
+  background: #1d4ed8 !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, .38) !important;
+  transform: translateY(-2px) !important;
+}
