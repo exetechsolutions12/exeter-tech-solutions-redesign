@@ -85,3 +85,47 @@
 .logo-process-pricing .btn {
   margin-top: 12px;
 }
+
+
+/* Larger supporting copy across logo design, process and portfolio sections. */
+body.logo-design-page main .logo-offerings-heading > p,
+body.logo-design-page main .logo-offering-copy > p,
+body.logo-design-page main .logo-portfolio-section > .container > .section-title > p,
+body.logo-design-page main .logo-portfolio-caption > p,
+body.logo-design-page main .logo-process-pricing p.logo-pricing-description {
+  font-size: 1.24rem !important;
+  line-height: 1.75 !important;
+}
+body.logo-design-page main .logo-offering-tag {
+  font-size: 1.05rem !important;
+  line-height: 1.5 !important;
+}
+body.logo-design-page main .logo-process-step h3 {
+  font-size: 1.22rem !important;
+  line-height: 1.35 !important;
+}
+body.logo-design-page main .logo-process-step p {
+  font-size: 1.12rem !important;
+  line-height: 1.72 !important;
+}
+body.logo-design-page main .logo-process-number {
+  width: 42px !important;
+  height: 42px !important;
+  font-size: 1.2rem !important;
+}
+body.logo-design-page main .logo-portfolio-caption h3 {
+  font-size: 1.35rem !important;
+  line-height: 1.3 !important;
+}
+@media (max-width: 760px) {
+  body.logo-design-page main .logo-offerings-heading > p,
+  body.logo-design-page main .logo-offering-copy > p,
+  body.logo-design-page main .logo-portfolio-section > .container > .section-title > p,
+  body.logo-design-page main .logo-portfolio-caption > p,
+  body.logo-design-page main .logo-process-pricing p.logo-pricing-description {
+    font-size: 1.12rem !important;
+    line-height: 1.68 !important;
+  }
+  body.logo-design-page main .logo-process-step h3 { font-size: 1.16rem !important; }
+  body.logo-design-page main .logo-process-step p { font-size: 1.06rem !important; }
+}
