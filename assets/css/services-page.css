@@ -2290,3 +2290,17 @@ body.services-page .services-followup-area{
     padding-top:38px !important;
   }
 }
+
+
+
+/* Services follow-up CTA buttons: use dark navy text on the pale-cyan fill. */
+html body.services-page .services-followup-cta > a.btn,
+html body.services-page .services-followup-safety-copy > p:last-child > a.btn {
+  color: #05294a !important;
+  -webkit-text-fill-color: #05294a !important;
+}
+html body.services-page .services-followup-cta > a.btn:hover,
+html body.services-page .services-followup-safety-copy > p:last-child > a.btn:hover {
+  color: #031f38 !important;
+  -webkit-text-fill-color: #031f38 !important;
+}
