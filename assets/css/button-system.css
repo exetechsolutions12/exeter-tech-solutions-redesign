@@ -524,3 +524,115 @@ html body.services-page .services-followup-cta > div > p {
     justify-self: start !important;
   }
 }
+
+
+/* Business support CTA: prevent the copy column collapsing to min-content width. */
+html body.business-support-page main .shared-enquiry-banner {
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  width: 100% !important;
+  max-width: 1000px !important;
+}
+html body.business-support-page main .shared-enquiry-banner > .home-support-cta-copy {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  justify-self: stretch !important;
+  align-self: center !important;
+  flex: initial !important;
+}
+html body.business-support-page main .shared-enquiry-banner > .home-support-cta-copy h2,
+html body.business-support-page main .shared-enquiry-banner > .home-support-cta-copy p {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+/* Compact closing calls to action on Digital Confidence and Logo Design. */
+html body.digital-confidence-page main .shared-enquiry-banner,
+html body.logo-design-page main .shared-enquiry-banner {
+  max-width: 940px !important;
+  gap: 22px !important;
+  padding: 20px 24px !important;
+}
+html body.digital-confidence-page main .shared-enquiry-banner .home-support-cta-copy,
+html body.logo-design-page main .shared-enquiry-banner .home-support-cta-copy {
+  padding-left: 20px !important;
+  border-left-width: 4px !important;
+}
+html body.digital-confidence-page main .shared-enquiry-banner .home-support-cta-copy h2,
+html body.logo-design-page main .shared-enquiry-banner .home-support-cta-copy h2 {
+  margin-bottom: 6px !important;
+  font-size: clamp(1.35rem, 2vw, 1.7rem) !important;
+  line-height: 1.2 !important;
+}
+html body.digital-confidence-page main .shared-enquiry-banner .home-support-cta-copy p,
+html body.logo-design-page main .shared-enquiry-banner .home-support-cta-copy p {
+  max-width: 680px !important;
+  font-size: .98rem !important;
+  line-height: 1.5 !important;
+}
+html body.digital-confidence-page main .shared-enquiry-banner > a.btn,
+html body.logo-design-page main .shared-enquiry-banner > a.btn {
+  min-height: 52px !important;
+  padding: 13px 20px !important;
+  font-size: .96rem !important;
+}
+@media (max-width: 760px) {
+  html body.digital-confidence-page main .shared-enquiry-banner,
+  html body.logo-design-page main .shared-enquiry-banner {
+    padding: 18px 18px !important;
+    gap: 16px !important;
+  }
+}
+
+/* Community closing CTA: keep the text and button in separate, predictable columns. */
+html body.community-page main .shared-enquiry-banner.community-idea-cta {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 24px !important;
+  width: 100% !important;
+  max-width: 1000px !important;
+  padding: 22px 28px !important;
+}
+html body.community-page main .shared-enquiry-banner.community-idea-cta > .community-idea-cta-copy {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  justify-self: stretch !important;
+  padding-left: 20px !important;
+  border-left: 4px solid #83d9ee !important;
+}
+html body.community-page main .shared-enquiry-banner.community-idea-cta > .community-idea-cta-copy h2 {
+  font-size: clamp(1.4rem, 2.1vw, 1.8rem) !important;
+  line-height: 1.2 !important;
+}
+html body.community-page main .shared-enquiry-banner.community-idea-cta > .community-idea-cta-copy p {
+  max-width: 720px !important;
+  font-size: 1rem !important;
+  line-height: 1.55 !important;
+}
+html body.community-page main .shared-enquiry-banner.community-idea-cta > a.btn {
+  position: static !important;
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  justify-self: end !important;
+  align-self: center !important;
+  white-space: nowrap !important;
+}
+@media (max-width: 760px) {
+  html body.community-page main .shared-enquiry-banner.community-idea-cta {
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 18px !important;
+    gap: 16px !important;
+  }
+  html body.community-page main .shared-enquiry-banner.community-idea-cta > a.btn {
+    justify-self: start !important;
+  }
+}
