@@ -13796,3 +13796,23 @@ html body.business-support-page main .service-page-intro > .practical-panel > h2
     padding: 0 !important;
   }
 }
+
+
+/* Logo Design: remove the oversized gap between the offerings and process sections. */
+html body.logo-design-page main > section.section.logo-intro-section.logo-offerings-section {
+  padding-top: clamp(48px, 6vw, 76px) !important;
+  padding-bottom: 24px !important;
+  margin-bottom: 0 !important;
+}
+html body.logo-design-page main > section.section.logo-process-section {
+  padding-top: 24px !important;
+  margin-top: 0 !important;
+}
+@media (max-width: 800px) {
+  html body.logo-design-page main > section.section.logo-intro-section.logo-offerings-section {
+    padding-bottom: 18px !important;
+  }
+  html body.logo-design-page main > section.section.logo-process-section {
+    padding-top: 18px !important;
+  }
+}
