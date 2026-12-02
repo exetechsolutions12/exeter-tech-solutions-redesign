@@ -13463,3 +13463,84 @@ body.logo-design-page .shared-enquiry-banner > a.btn:hover {
     white-space: normal !important;
   }
 }
+
+
+/* Final compact Home Support CTA sizing.
+   Keep the reference layout, but use the site's standard .btn dimensions
+   (the same treatment as the About page's "Get in touch" button). */
+body.home-support-page .home-support-final .cta.home-support-cta {
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 28px !important;
+  width: 100% !important;
+  max-width: 1000px !important;
+  min-height: 0 !important;
+  padding: 24px 30px !important;
+  border-width: 2px !important;
+  border-radius: 22px !important;
+}
+body.home-support-page .home-support-final .home-support-cta-copy {
+  padding-left: 26px !important;
+  border-left-width: 6px !important;
+}
+body.home-support-page .home-support-final .home-support-cta-copy h2 {
+  margin: 0 0 7px !important;
+  font-size: clamp(1.65rem, 2.4vw, 2rem) !important;
+  line-height: 1.2 !important;
+}
+body.home-support-page .home-support-final .home-support-cta-copy p {
+  font-size: 1rem !important;
+  line-height: 1.55 !important;
+}
+body.home-support-page .home-support-final .home-support-cta > a.btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 13px 24px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #2563eb !important;
+  color: #fff !important;
+  font-family: 'Segoe UI', Arial, sans-serif !important;
+  font-size: .95rem !important;
+  font-weight: 750 !important;
+  line-height: 1.4 !important;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, .28) !important;
+  white-space: nowrap !important;
+  transform: none !important;
+}
+body.home-support-page .home-support-final .home-support-cta > a.btn:hover {
+  background: #1d4ed8 !important;
+  color: #fff !important;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, .38) !important;
+  transform: translateY(-2px) !important;
+}
+@media (max-width: 900px) {
+  body.home-support-page .home-support-final .cta.home-support-cta {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    gap: 20px !important;
+    padding: 22px 24px !important;
+  }
+  body.home-support-page .home-support-final .home-support-cta > a.btn {
+    justify-self: end !important;
+  }
+}
+@media (max-width: 620px) {
+  body.home-support-page .home-support-final .cta.home-support-cta {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+    padding: 22px 20px !important;
+  }
+  body.home-support-page .home-support-final .home-support-cta-copy {
+    padding-left: 18px !important;
+    border-left-width: 5px !important;
+  }
+  body.home-support-page .home-support-final .home-support-cta > a.btn {
+    justify-self: start !important;
+    width: auto !important;
+    white-space: normal !important;
+  }
+}
