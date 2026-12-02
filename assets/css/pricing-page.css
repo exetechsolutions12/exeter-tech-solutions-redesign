@@ -3603,3 +3603,14 @@ body.pricing-page main > .section:last-of-type .cta {
   background-image:none !important;
   box-shadow:none !important;
 }
+
+
+/* Pricing page: remove the legacy decorative CTA pseudo-icon.
+   The banner already contains its own speech-bubble icon in the HTML. */
+body.pricing-page main > .section:last-of-type .cta::before {
+  content: none !important;
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: none !important;
+}
