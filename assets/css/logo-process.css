@@ -129,3 +129,24 @@ body.logo-design-page main .logo-portfolio-caption h3 {
   body.logo-design-page main .logo-process-step h3 { font-size: 1.16rem !important; }
   body.logo-design-page main .logo-process-step p { font-size: 1.06rem !important; }
 }
+
+
+/* Logo Design: close the excessive gap between offerings and process. */
+html body.logo-design-page main > section.logo-intro-section.logo-offerings-section {
+  padding-top: clamp(48px, 5vw, 72px) !important;
+  padding-bottom: 38px !important;
+  margin-bottom: 0 !important;
+}
+html body.logo-design-page main > section.logo-process-section {
+  padding-top: 38px !important;
+  margin-top: 0 !important;
+}
+@media (max-width: 760px) {
+  html body.logo-design-page main > section.logo-intro-section.logo-offerings-section {
+    padding-top: 38px !important;
+    padding-bottom: 28px !important;
+  }
+  html body.logo-design-page main > section.logo-process-section {
+    padding-top: 28px !important;
+  }
+}
