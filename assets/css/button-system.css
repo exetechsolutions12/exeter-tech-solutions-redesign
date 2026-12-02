@@ -359,3 +359,120 @@ html body .services-followup-cta > .eyebrow {
     justify-self: stretch !important;
   }
 }
+
+
+/* High-specificity guard: page-specific legacy CTA rules must not undo the
+   shared closing-banner layout or button appearance above. */
+html body.home-support-page .home-support-final .cta.home-support-cta,
+html body.digital-confidence-page main .shared-enquiry-banner,
+html body.business-support-page main .shared-enquiry-banner,
+html body.community-page main .shared-enquiry-banner.community-idea-cta,
+html body.logo-design-page main .shared-enquiry-banner,
+html body.pricing-page main > .section:last-of-type .cta.shared-enquiry-banner,
+html body.website-services-page main .shared-enquiry-banner.website-services-cta,
+html body.about-page .about-final-cta-inner,
+html body.services-page .services-followup-cta {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: 28px !important;
+  width: 100% !important;
+  max-width: 1000px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  padding: 26px 30px !important;
+  border: 2px solid #83d9ee !important;
+  border-radius: 22px !important;
+  background: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+html body.home-support-page .home-support-final .home-support-cta-copy,
+html body.digital-confidence-page main .shared-enquiry-banner > .home-support-cta-copy,
+html body.business-support-page main .shared-enquiry-banner > .home-support-cta-copy,
+html body.community-page main .shared-enquiry-banner.community-idea-cta > .community-idea-cta-copy,
+html body.logo-design-page main .shared-enquiry-banner > .home-support-cta-copy,
+html body.pricing-page main > .section:last-of-type .cta.shared-enquiry-banner > .home-support-cta-copy,
+html body.website-services-page main .shared-enquiry-banner.website-services-cta > .website-services-cta-copy,
+html body.about-page .about-final-cta-inner > div:first-child,
+html body.services-page .services-followup-cta > div {
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 0 0 26px !important;
+  border: 0 !important;
+  border-left: 6px solid #83d9ee !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html body.home-support-page .home-support-final .home-support-cta > a.btn,
+html body.digital-confidence-page main .shared-enquiry-banner > a.btn,
+html body.business-support-page main .shared-enquiry-banner > a.btn,
+html body.community-page main .shared-enquiry-banner.community-idea-cta > a.btn,
+html body.logo-design-page main .shared-enquiry-banner > a.btn,
+html body.pricing-page main > .section:last-of-type .cta.shared-enquiry-banner > a.btn,
+html body.website-services-page main .shared-enquiry-banner.website-services-cta > a.btn,
+html body.about-page .about-final-cta-inner > a.btn,
+html body.services-page .services-followup-cta > a.btn {
+  justify-self: end !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  min-height: 64px !important;
+  margin: 0 !important;
+  padding: 18px 32px !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  background: #83d9ee !important;
+  background-color: #83d9ee !important;
+  color: #082b49 !important;
+  -webkit-text-fill-color: #082b49 !important;
+  font-size: 1.08rem !important;
+  font-weight: 750 !important;
+  white-space: nowrap !important;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.14) !important;
+  transform: none !important;
+}
+@media (max-width: 760px) {
+  html body.home-support-page .home-support-final .cta.home-support-cta,
+  html body.digital-confidence-page main .shared-enquiry-banner,
+  html body.business-support-page main .shared-enquiry-banner,
+  html body.community-page main .shared-enquiry-banner.community-idea-cta,
+  html body.logo-design-page main .shared-enquiry-banner,
+  html body.pricing-page main > .section:last-of-type .cta.shared-enquiry-banner,
+  html body.website-services-page main .shared-enquiry-banner.website-services-cta,
+  html body.about-page .about-final-cta-inner,
+  html body.services-page .services-followup-cta {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px !important;
+    padding: 22px 20px !important;
+  }
+  html body.home-support-page .home-support-final .home-support-cta-copy,
+  html body.digital-confidence-page main .shared-enquiry-banner > .home-support-cta-copy,
+  html body.business-support-page main .shared-enquiry-banner > .home-support-cta-copy,
+  html body.community-page main .shared-enquiry-banner.community-idea-cta > .community-idea-cta-copy,
+  html body.logo-design-page main .shared-enquiry-banner > .home-support-cta-copy,
+  html body.pricing-page main > .section:last-of-type .cta.shared-enquiry-banner > .home-support-cta-copy,
+  html body.website-services-page main .shared-enquiry-banner.website-services-cta > .website-services-cta-copy,
+  html body.about-page .about-final-cta-inner > div:first-child,
+  html body.services-page .services-followup-cta > div {
+    padding-left: 20px !important;
+    border-left-width: 5px !important;
+  }
+  html body.home-support-page .home-support-final .home-support-cta > a.btn,
+  html body.digital-confidence-page main .shared-enquiry-banner > a.btn,
+  html body.business-support-page main .shared-enquiry-banner > a.btn,
+  html body.community-page main .shared-enquiry-banner.community-idea-cta > a.btn,
+  html body.logo-design-page main .shared-enquiry-banner > a.btn,
+  html body.pricing-page main > .section:last-of-type .cta.shared-enquiry-banner > a.btn,
+  html body.website-services-page main .shared-enquiry-banner.website-services-cta > a.btn,
+  html body.about-page .about-final-cta-inner > a.btn,
+  html body.services-page .services-followup-cta > a.btn {
+    justify-self: start !important;
+    width: auto !important;
+    min-height: 56px !important;
+    padding: 15px 24px !important;
+    white-space: normal !important;
+  }
+}
