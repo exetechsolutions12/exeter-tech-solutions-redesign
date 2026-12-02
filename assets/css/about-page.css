@@ -1996,3 +1996,17 @@
   letter-spacing: .13em !important;
   text-transform: uppercase !important;
 }
+
+
+
+/* About page final CTA: dark navy text on the pale-cyan Get in touch button. */
+html body .about-page .about-final-cta .btn,
+html body .about-page .about-final-cta a.btn {
+  color: #05294a !important;
+  -webkit-text-fill-color: #05294a !important;
+}
+html body .about-page .about-final-cta .btn:hover,
+html body .about-page .about-final-cta a.btn:hover {
+  color: #031f38 !important;
+  -webkit-text-fill-color: #031f38 !important;
+}
