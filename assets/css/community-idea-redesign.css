@@ -1173,3 +1173,72 @@ body.community-page .community-individual-card > p:not(.community-individual-not
     line-height: 1.62 !important;
   }
 }
+
+
+/* Final community CTA layout: three true columns keep the icon, copy and
+   action on one horizontal line at desktop widths. */
+body.community-page main .community-idea-cta {
+  display: grid !important;
+  grid-template-columns: 76px minmax(0, 1fr) 230px !important;
+  grid-template-areas: "icon copy action" !important;
+  align-items: center !important;
+  justify-items: stretch !important;
+  gap: clamp(24px, 3vw, 48px) !important;
+}
+body.community-page main .community-idea-cta > .home-support-cta-icon {
+  grid-area: icon !important;
+  justify-self: center !important;
+  align-self: center !important;
+  width: 68px !important;
+  height: 68px !important;
+}
+body.community-page main .community-idea-cta > .community-idea-cta-copy {
+  grid-area: copy !important;
+  min-width: 0 !important;
+  padding: 0 0 0 clamp(22px, 2.2vw, 36px) !important;
+  border-left: 2px solid #83d9ee !important;
+  align-self: center !important;
+}
+body.community-page main .community-idea-cta > .btn,
+body.community-page main .community-idea-cta > a.btn {
+  grid-area: action !important;
+  justify-self: end !important;
+  align-self: center !important;
+  width: 230px !important;
+  min-width: 0 !important;
+  min-height: 64px !important;
+  padding: 16px 22px !important;
+  border-radius: 14px !important;
+}
+@media (max-width: 760px) {
+  body.community-page main .community-idea-cta {
+    grid-template-columns: 64px minmax(0, 1fr) !important;
+    grid-template-areas: "icon copy" "action action" !important;
+    gap: 22px !important;
+  }
+  body.community-page main .community-idea-cta > .home-support-cta-icon {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  body.community-page main .community-idea-cta > .community-idea-cta-copy {
+    padding-left: 20px !important;
+    border-left-width: 2px !important;
+  }
+  body.community-page main .community-idea-cta > .btn,
+  body.community-page main .community-idea-cta > a.btn {
+    justify-self: stretch !important;
+    width: 100% !important;
+    min-height: 60px !important;
+  }
+}
+@media (max-width: 480px) {
+  body.community-page main .community-idea-cta {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "icon" "copy" "action" !important;
+    gap: 18px !important;
+  }
+  body.community-page main .community-idea-cta > .community-idea-cta-copy {
+    padding: 0 !important;
+    border: 0 !important;
+  }
+}
