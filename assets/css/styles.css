@@ -13575,3 +13575,94 @@ html body.home-support-page .home-support-final .home-support-cta > a.btn:focus-
   box-shadow: inset 0 0 0 1px rgba(255,255,255,.18) !important;
   transform: translateY(-1px) !important;
 }
+
+
+/* ==========================================================
+   LARGER, MORE READABLE SERVICE-PAGE CONTENT
+   Applied consistently to the service descriptions, paragraphs,
+   feature lists and supporting information across the service pages.
+   ========================================================== */
+body.services-page main p,
+body.home-support-page main p,
+body.digital-confidence-page main p,
+body.business-support-page main p,
+body.website-services-page main p,
+body.logo-design-page main p,
+body.community-page main p {
+  font-size: 1.16rem !important;
+  line-height: 1.72 !important;
+}
+body.services-page main li,
+body.home-support-page main li,
+body.digital-confidence-page main li,
+body.business-support-page main li,
+body.website-services-page main li,
+body.logo-design-page main li,
+body.community-page main li {
+  font-size: 1.12rem !important;
+  line-height: 1.65 !important;
+}
+body.services-page .services-choice-card .services-card-content > h2 {
+  font-size: clamp(1.45rem, 2vw, 1.7rem) !important;
+  line-height: 1.25 !important;
+}
+body.services-page .services-feature-list {
+  row-gap: 9px !important;
+}
+body.services-page .services-price-note span {
+  font-size: 1.12rem !important;
+  line-height: 1.6 !important;
+}
+body.home-support-page .home-support-details h3,
+body.business-support-page .service-detail-item h3,
+body.logo-design-page .logo-offering-card h3,
+body.community-page .community-format-card h3 {
+  font-size: clamp(1.28rem, 1.8vw, 1.5rem) !important;
+  line-height: 1.3 !important;
+}
+body.digital-confidence-page .confidence-topic-grid p {
+  font-size: 1.16rem !important;
+  line-height: 1.65 !important;
+}
+body.business-support-page .service-detail-item p,
+body.business-support-page .practical-panel p,
+body.business-support-page .service-page-intro p {
+  font-size: 1.16rem !important;
+  line-height: 1.72 !important;
+}
+body.business-support-page .check-list li {
+  font-size: 1.12rem !important;
+}
+body.community-page .community-topic-list li,
+body.community-page .community-format-card p,
+body.community-page .community-idea-copy p {
+  font-size: 1.16rem !important;
+  line-height: 1.72 !important;
+}
+@media (max-width: 760px) {
+  body.services-page main p,
+  body.home-support-page main p,
+  body.digital-confidence-page main p,
+  body.business-support-page main p,
+  body.website-services-page main p,
+  body.logo-design-page main p,
+  body.community-page main p {
+    font-size: 1.08rem !important;
+    line-height: 1.65 !important;
+  }
+  body.services-page main li,
+  body.home-support-page main li,
+  body.digital-confidence-page main li,
+  body.business-support-page main li,
+  body.website-services-page main li,
+  body.logo-design-page main li,
+  body.community-page main li {
+    font-size: 1.05rem !important;
+    line-height: 1.6 !important;
+  }
+  body.digital-confidence-page .confidence-topic-grid p,
+  body.community-page .community-topic-list li,
+  body.community-page .community-format-card p {
+    font-size: 1.08rem !important;
+  }
+}
