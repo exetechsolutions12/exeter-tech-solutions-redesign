@@ -1143,3 +1143,33 @@ body.community-page .community-idea-cta > a.btn {
     min-height: 60px !important;
   }
 }
+
+
+/* Increase the supporting copy across community formats, upcoming sessions
+   and individual digital-confidence visits for easier reading. */
+body.community-page .community-format-card p {
+  font-size: 1.22rem !important;
+  line-height: 1.75 !important;
+}
+body.community-page .community-feature-pair .community-coming-copy p {
+  font-size: 1.18rem !important;
+  line-height: 1.75 !important;
+}
+body.community-page .community-individual-card > p:not(.community-individual-note) {
+  font-size: 1.16rem !important;
+  line-height: 1.72 !important;
+}
+@media (max-width: 620px) {
+  body.community-page .community-format-card p {
+    font-size: 1.1rem !important;
+    line-height: 1.65 !important;
+  }
+  body.community-page .community-feature-pair .community-coming-copy p {
+    font-size: 1.08rem !important;
+    line-height: 1.65 !important;
+  }
+  body.community-page .community-individual-card > p:not(.community-individual-note) {
+    font-size: 1.08rem !important;
+    line-height: 1.62 !important;
+  }
+}
