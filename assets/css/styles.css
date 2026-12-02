@@ -12921,3 +12921,77 @@ html body main .home-approach-card .home-approach-expectations p {
     line-height: 1.5 !important;
   }
 }
+
+
+
+/* Reviews typography and heading spacing — homepage and full reviews page. */
+#customer-feedback .customer-feedback-header .section-title > p,
+.review-archive > .container > .section-title > p {
+  font-size: 1.2rem !important;
+  line-height: 1.65 !important;
+  max-width: 850px !important;
+}
+
+/* Lift the small "Real customer feedback" label and give the heading clear space. */
+#customer-feedback .customer-feedback-header .section-title > .eyebrow,
+.review-archive > .container > .section-title > .eyebrow {
+  position: relative !important;
+  top: -10px !important;
+  margin-bottom: 4px !important;
+}
+#customer-feedback .customer-feedback-header .section-title > h2,
+.review-archive > .container > .section-title > h1 {
+  margin-top: 8px !important;
+  clear: both !important;
+}
+
+/* Increase all review content for easier reading on both review surfaces. */
+#customer-feedback .review-quote,
+.review-archive .review-quote,
+#customer-feedback .review-card:first-child .review-quote,
+.review-archive .review-card:first-child .review-quote {
+  font-size: 1.18rem !important;
+  line-height: 1.75 !important;
+}
+#customer-feedback .review-customer,
+.review-archive .review-customer {
+  font-size: 1rem !important;
+  line-height: 1.55 !important;
+}
+#customer-feedback .review-date,
+.review-archive .review-date {
+  font-size: .9rem !important;
+}
+#customer-feedback .review-rating span,
+.review-archive .review-rating span {
+  font-size: 1.3rem !important;
+}
+#customer-feedback .review-rating strong,
+.review-archive .review-rating strong {
+  font-size: .95rem !important;
+}
+#customer-feedback .review-more,
+.review-archive .review-more,
+.review-archive .review-archive-cta > p {
+  font-size: 1.05rem !important;
+  line-height: 1.6 !important;
+}
+
+@media (max-width: 700px) {
+  #customer-feedback .customer-feedback-header .section-title > p,
+  .review-archive > .container > .section-title > p {
+    font-size: 1.08rem !important;
+    line-height: 1.6 !important;
+  }
+  #customer-feedback .review-quote,
+  .review-archive .review-quote,
+  #customer-feedback .review-card:first-child .review-quote,
+  .review-archive .review-card:first-child .review-quote {
+    font-size: 1.08rem !important;
+    line-height: 1.65 !important;
+  }
+  #customer-feedback .review-customer,
+  .review-archive .review-customer {
+    font-size: .95rem !important;
+  }
+}
