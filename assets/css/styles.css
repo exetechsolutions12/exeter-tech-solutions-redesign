@@ -13201,3 +13201,113 @@ body.home-support-page .home-support-final .home-support-cta > a.btn:hover {
     min-width: 0 !important;
   }
 }
+
+
+/* Shared closing enquiry banners: match the revised Home Support / Community
+   reference. No speech-bubble icon, thick cyan copy divider, pale-cyan action. */
+body.digital-confidence-page .shared-enquiry-banner,
+body.business-support-page .shared-enquiry-banner,
+body.logo-design-page .shared-enquiry-banner {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: clamp(28px, 4vw, 64px) !important;
+  width: 100% !important;
+  max-width: 1180px !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  padding: clamp(28px, 3.2vw, 48px) clamp(28px, 4vw, 64px) !important;
+  border: 2px solid #83d9ee !important;
+  border-radius: 24px !important;
+  background: transparent !important;
+  color: #fff !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+body.digital-confidence-page .shared-enquiry-banner .home-support-cta-copy,
+body.business-support-page .shared-enquiry-banner .home-support-cta-copy,
+body.logo-design-page .shared-enquiry-banner .home-support-cta-copy {
+  min-width: 0 !important;
+  padding: 0 0 0 clamp(28px, 3vw, 52px) !important;
+  border-left: 9px solid #83d9ee !important;
+  background: transparent !important;
+  color: #fff !important;
+}
+body.digital-confidence-page .shared-enquiry-banner .home-support-cta-copy h2,
+body.business-support-page .shared-enquiry-banner .home-support-cta-copy h2,
+body.logo-design-page .shared-enquiry-banner .home-support-cta-copy h2 {
+  margin: 0 0 12px !important;
+  color: #fff !important;
+  font-size: clamp(2rem, 3.4vw, 3rem) !important;
+  line-height: 1.15 !important;
+}
+body.digital-confidence-page .shared-enquiry-banner .home-support-cta-copy p,
+body.business-support-page .shared-enquiry-banner .home-support-cta-copy p,
+body.logo-design-page .shared-enquiry-banner .home-support-cta-copy p {
+  max-width: 900px !important;
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: clamp(1.1rem, 1.55vw, 1.4rem) !important;
+  line-height: 1.55 !important;
+}
+body.digital-confidence-page .shared-enquiry-banner > a.btn,
+body.business-support-page .shared-enquiry-banner > a.btn,
+body.logo-design-page .shared-enquiry-banner > a.btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 296px !important;
+  min-height: 92px !important;
+  margin: 0 !important;
+  padding: 24px 42px !important;
+  border: 0 !important;
+  border-radius: 14px !important;
+  background: #83d9ee !important;
+  color: #082b49 !important;
+  font-family: 'Poppins', sans-serif !important;
+  font-size: 1.2rem !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  transform: none !important;
+}
+body.digital-confidence-page .shared-enquiry-banner > a.btn:hover,
+body.business-support-page .shared-enquiry-banner > a.btn:hover,
+body.logo-design-page .shared-enquiry-banner > a.btn:hover {
+  background: #9be5f3 !important;
+  color: #082b49 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .12) !important;
+  transform: translateY(-2px) !important;
+}
+@media (max-width: 900px) {
+  body.digital-confidence-page .shared-enquiry-banner,
+  body.business-support-page .shared-enquiry-banner,
+  body.logo-design-page .shared-enquiry-banner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 24px !important;
+  }
+  body.digital-confidence-page .shared-enquiry-banner > a.btn,
+  body.business-support-page .shared-enquiry-banner > a.btn,
+  body.logo-design-page .shared-enquiry-banner > a.btn {
+    justify-self: start !important;
+    min-width: 240px !important;
+    min-height: 72px !important;
+  }
+}
+@media (max-width: 620px) {
+  body.digital-confidence-page .shared-enquiry-banner .home-support-cta-copy,
+  body.business-support-page .shared-enquiry-banner .home-support-cta-copy,
+  body.logo-design-page .shared-enquiry-banner .home-support-cta-copy {
+    padding-left: 20px !important;
+    border-left-width: 6px !important;
+  }
+  body.digital-confidence-page .shared-enquiry-banner > a.btn,
+  body.business-support-page .shared-enquiry-banner > a.btn,
+  body.logo-design-page .shared-enquiry-banner > a.btn {
+    justify-self: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+}
