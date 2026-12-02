@@ -13916,3 +13916,24 @@ html.high-contrast body .accessibility-tools > button.accessibility-toggle {
     transform: none !important;
   }
 }
+
+
+/* On narrow screens, remove the outer left rule from the stacked footer.
+   Keep the horizontal separators between the footer sections. */
+@media (max-width: 520px) {
+  html body .footer .footer-grid,
+  html body .footer .footer-grid > div,
+  html body .footer .footer-grid > div:first-child,
+  html body .footer .footer-grid > div:nth-child(2),
+  html body .footer .footer-grid > div:nth-child(3),
+  html body .footer .footer-grid > div:last-child {
+    border-left: 0 !important;
+    border-inline-start: 0 !important;
+  }
+  html body .footer .footer-grid > div:not(:last-child) {
+    border-bottom: 1px solid rgba(141, 228, 251, .45) !important;
+  }
+  html body .footer .footer-grid > div:last-child {
+    border-bottom: 0 !important;
+  }
+}
