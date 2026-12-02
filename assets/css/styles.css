@@ -12995,3 +12995,36 @@ html body main .home-approach-card .home-approach-expectations p {
     font-size: .95rem !important;
   }
 }
+
+
+
+/* Homepage service-card "Explore ..." links: use clear blue text links,
+   rather than the filled CTA button treatment. */
+#support-options .service-choice-card .service-choice-content > a.btn,
+#support-options .service-choice-card .service-choice-content > a.btn.secondary {
+  display: inline-flex !important;
+  align-self: flex-start !important;
+  min-height: 0 !important;
+  margin-top: 18px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #286fae !important;
+  -webkit-text-fill-color: #286fae !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  line-height: 1.45 !important;
+  text-align: left !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+}
+#support-options .service-choice-card .service-choice-content > a.btn:hover,
+#support-options .service-choice-card .service-choice-content > a.btn.secondary:hover {
+  color: #15528b !important;
+  -webkit-text-fill-color: #15528b !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  text-decoration: underline !important;
+}
