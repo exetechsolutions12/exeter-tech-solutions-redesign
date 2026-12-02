@@ -13869,3 +13869,28 @@ html.high-contrast .accessibility-toggle {
   outline-offset: 3px !important;
   border-radius: 2px !important;
 }
+
+
+/* Force the accessibility launcher colours over generic button/theme rules. */
+html body .accessibility-tools > button.accessibility-toggle,
+html body .accessibility-tools > button.accessibility-toggle:link,
+html body .accessibility-tools > button.accessibility-toggle:visited,
+html body .accessibility-tools > button.accessibility-toggle:active {
+  background: #75d5e8 !important;
+  background-color: #75d5e8 !important;
+  color: #05294a !important;
+  border: 2px solid #83dff0 !important;
+  box-shadow: 0 6px 20px rgba(5, 41, 74, .22) !important;
+}
+html body .accessibility-tools > button.accessibility-toggle:hover {
+  background: #8be0ef !important;
+  background-color: #8be0ef !important;
+  color: #05294a !important;
+  border-color: #a0e9f4 !important;
+}
+html.high-contrast body .accessibility-tools > button.accessibility-toggle {
+  background: #000 !important;
+  background-color: #000 !important;
+  color: #fff !important;
+  border-color: #83dff0 !important;
+}
