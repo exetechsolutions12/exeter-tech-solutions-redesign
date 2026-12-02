@@ -13937,3 +13937,54 @@ html.high-contrast body .accessibility-tools > button.accessibility-toggle {
     border-bottom: 0 !important;
   }
 }
+
+
+/* Mobile accessibility launcher: remove any dark wrapper/backplate and
+   render the cyan outlined pill as the only visible element. */
+@media (max-width: 700px) {
+  html body .accessibility-tools {
+    display: block !important;
+    position: fixed !important;
+    right: 10px !important;
+    bottom: 10px !important;
+    width: max-content !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    isolation: isolate !important;
+  }
+  html body .accessibility-tools::before,
+  html body .accessibility-tools::after {
+    content: none !important;
+    display: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html body .accessibility-tools > button.accessibility-toggle {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 46px !important;
+    margin: 0 !important;
+    padding: 10px 16px !important;
+    background: #75d5e8 !important;
+    background-color: #75d5e8 !important;
+    color: #05294a !important;
+    -webkit-text-fill-color: #05294a !important;
+    border: 2px solid #83dff0 !important;
+    border-radius: 999px !important;
+    box-shadow: 0 6px 20px rgba(5, 41, 74, .22) !important;
+    outline: none !important;
+    text-decoration: none !important;
+  }
+}
