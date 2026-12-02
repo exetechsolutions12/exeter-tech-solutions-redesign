@@ -13743,3 +13743,26 @@ html body.digital-confidence-page main .confidence-topics-section > .container >
     line-height: 1.6 !important;
   }
 }
+
+
+/* Business Support: make the explanatory copy comfortably readable. */
+html body.business-support-page main .service-page-intro > div > p,
+html body.business-support-page main .service-page-intro > .practical-panel > p,
+html body.business-support-page main .section-title > p,
+html body.business-support-page main .service-detail-item > p {
+  font-size: 1.24rem !important;
+  line-height: 1.75 !important;
+}
+html body.business-support-page main .service-page-intro > .practical-panel > h2 {
+  font-size: 1.55rem !important;
+  line-height: 1.25 !important;
+}
+@media (max-width: 760px) {
+  html body.business-support-page main .service-page-intro > div > p,
+  html body.business-support-page main .service-page-intro > .practical-panel > p,
+  html body.business-support-page main .section-title > p,
+  html body.business-support-page main .service-detail-item > p {
+    font-size: 1.12rem !important;
+    line-height: 1.68 !important;
+  }
+}
