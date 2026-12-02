@@ -636,3 +636,26 @@ html body.community-page main .shared-enquiry-banner.community-idea-cta > a.btn 
     justify-self: start !important;
   }
 }
+
+
+/* Reset legacy mobile grid placement on the Services next-steps CTA.
+   The copy and action now use the same two-column/stacked layout at every width. */
+html body.services-page .services-followup-cta > div {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  justify-self: stretch !important;
+  width: auto !important;
+}
+html body.services-page .services-followup-cta > a.btn {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  justify-self: start !important;
+  white-space: normal !important;
+}
+@media (max-width: 760px) {
+  html body.services-page .services-followup-cta > div,
+  html body.services-page .services-followup-cta > a.btn {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}
