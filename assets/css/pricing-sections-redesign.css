@@ -1172,3 +1172,27 @@ body.pricing-page #main .pricing-category-content > .pricing-row:not(:last-child
     line-height: 1.42 !important;
   }
 }
+
+
+/* Pricing page: make service descriptions comfortably readable beneath each title. */
+html body.pricing-page main .pricing-row-copy p {
+  font-size: 1.16rem !important;
+  line-height: 1.62 !important;
+}
+html body.pricing-page main .pricing-row-copy p + p {
+  margin-top: 7px !important;
+}
+html body.pricing-page main .pricing-category-content > .pricing-row {
+  padding-top: 15px !important;
+  padding-bottom: 15px !important;
+}
+@media (max-width: 700px) {
+  html body.pricing-page main .pricing-row-copy p {
+    font-size: 1.06rem !important;
+    line-height: 1.58 !important;
+  }
+  html body.pricing-page main .pricing-category-content > .pricing-row {
+    padding-top: 13px !important;
+    padding-bottom: 13px !important;
+  }
+}
