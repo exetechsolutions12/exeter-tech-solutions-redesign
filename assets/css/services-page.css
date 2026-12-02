@@ -2430,3 +2430,25 @@ html body.services-page main .services-followup-safety p:last-child {
     height: 52px !important;
   }
 }
+
+
+/* Mobile Services rows: headings must begin at the same left edge as their
+   descriptions. The heading was inheriting centred text alignment. */
+@media (max-width: 680px) {
+  html body.services-page main .services-choice-card .services-card-content > h2,
+  html body.services-page main .services-choice-card .services-card-content > h2.editable {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    align-self: stretch !important;
+    margin: 0 0 7px !important;
+    padding: 0 !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+    transform: none !important;
+    justify-self: start !important;
+  }
+  html body.services-page main .services-choice-card .services-card-content > p {
+    text-align: left !important;
+  }
+}
