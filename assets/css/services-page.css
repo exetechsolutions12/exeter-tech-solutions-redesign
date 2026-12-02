@@ -2304,3 +2304,129 @@ html body.services-page .services-followup-safety-copy > p:last-child > a.btn:ho
   color: #031f38 !important;
   -webkit-text-fill-color: #031f38 !important;
 }
+
+
+/* Services page: correct the next-steps panel proportions shown in the latest screenshot. */
+html body.services-page main .services-followup-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: clamp(28px, 3vw, 44px) !important;
+}
+html body.services-page main .services-followup-cta {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 12px 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-left: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+html body.services-page main .services-followup-cta > div {
+  display: block !important;
+  flex: none !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+html body.services-page main .services-followup-cta .eyebrow {
+  margin: 0 0 18px !important;
+}
+html body.services-page main .services-followup-cta h2 {
+  max-width: 100% !important;
+  margin: 0 0 14px !important;
+  font-size: clamp(1.9rem, 2.35vw, 2.25rem) !important;
+  line-height: 1.16 !important;
+}
+html body.services-page main .services-followup-cta p {
+  max-width: 100% !important;
+  margin: 0 !important;
+  font-size: 1.16rem !important;
+  line-height: 1.7 !important;
+}
+html body.services-page main .services-followup-cta > a.btn {
+  position: static !important;
+  display: inline-flex !important;
+  align-self: flex-start !important;
+  flex: none !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 24px 0 0 !important;
+  white-space: normal !important;
+}
+html body.services-page main .services-followup-safety {
+  display: grid !important;
+  grid-template-columns: 64px minmax(0, 1fr) !important;
+  align-items: start !important;
+  column-gap: 24px !important;
+  row-gap: 0 !important;
+  width: 100% !important;
+  height: auto !important;
+  min-width: 0 !important;
+  padding: 12px 0 !important;
+  overflow: visible !important;
+}
+html body.services-page main .services-followup-safety > .services-followup-icon {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  position: static !important;
+  width: 64px !important;
+  height: 64px !important;
+  margin: 0 !important;
+}
+html body.services-page main .services-followup-safety > .services-followup-safety-copy {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+html body.services-page main .services-followup-safety h2 {
+  margin: 0 0 14px !important;
+  font-size: 1.55rem !important;
+  line-height: 1.25 !important;
+}
+html body.services-page main .services-followup-safety p {
+  margin: 0 0 14px !important;
+  font-size: 1.12rem !important;
+  line-height: 1.68 !important;
+}
+html body.services-page main .services-followup-safety p:last-child {
+  margin: 8px 0 0 !important;
+  padding: 0 !important;
+}
+@media (max-width: 760px) {
+  html body.services-page main .services-followup-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 28px !important;
+  }
+  html body.services-page main .services-followup-cta {
+    padding: 0 !important;
+  }
+  html body.services-page main .services-followup-cta h2 {
+    font-size: 1.8rem !important;
+  }
+  html body.services-page main .services-followup-cta p,
+  html body.services-page main .services-followup-safety p {
+    font-size: 1.08rem !important;
+    line-height: 1.65 !important;
+  }
+  html body.services-page main .services-followup-safety {
+    grid-template-columns: 52px minmax(0, 1fr) !important;
+    column-gap: 16px !important;
+  }
+  html body.services-page main .services-followup-safety > .services-followup-icon {
+    width: 52px !important;
+    height: 52px !important;
+  }
+}
