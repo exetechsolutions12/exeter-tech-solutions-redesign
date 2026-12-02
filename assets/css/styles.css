@@ -13988,3 +13988,35 @@ html.high-contrast body .accessibility-tools > button.accessibility-toggle {
     text-decoration: none !important;
   }
 }
+
+
+/* MOBILE HOMEPAGE: left-align the three requested service-card headings
+   with the description text beneath each heading. */
+@media screen and (max-width: 700px) {
+  html body #support-options .service-choice-grid > .service-choice-card:nth-child(1) .service-choice-content > h3,
+  html body #support-options .service-choice-grid > .service-choice-card:nth-child(3) .service-choice-content > h3,
+  html body #support-options .service-choice-grid > .service-choice-card:nth-child(6) .service-choice-content > h3 {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 0 8px 0 !important;
+    padding: 0 !important;
+    align-self: flex-start !important;
+    justify-self: start !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+    transform: none !important;
+    position: static !important;
+    inset: auto !important;
+  }
+
+  html body #support-options .service-choice-grid > .service-choice-card:nth-child(1) .service-choice-content > p,
+  html body #support-options .service-choice-grid > .service-choice-card:nth-child(3) .service-choice-content > p,
+  html body #support-options .service-choice-grid > .service-choice-card:nth-child(6) .service-choice-content > p {
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+  }
+}
