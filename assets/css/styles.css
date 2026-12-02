@@ -13766,3 +13766,33 @@ html body.business-support-page main .service-page-intro > .practical-panel > h2
     line-height: 1.68 !important;
   }
 }
+
+
+/* Homepage support options: reduce the mobile icon gutter so service headings
+   and their descriptions sit closer to the left edge of each row. */
+@media (max-width: 620px) {
+  body #support-options .service-choice-card {
+    grid-template-columns: 42px 2px minmax(0, 1fr) !important;
+    column-gap: 10px !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  body #support-options .support-option-icon {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    border-radius: 11px !important;
+  }
+  body #support-options .support-option-icon svg {
+    width: 27px !important;
+    height: 27px !important;
+  }
+  body #support-options .support-option-divider {
+    height: 42px !important;
+  }
+  body #support-options .service-choice-content {
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
