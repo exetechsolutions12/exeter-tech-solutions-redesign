@@ -1242,3 +1242,18 @@ body.community-page main .community-idea-cta > a.btn {
     border: 0 !important;
   }
 }
+
+
+/* Start a conversation: use the dark navy button treatment requested. */
+body.community-page main .community-idea-cta > .btn,
+body.community-page main .community-idea-cta > a.btn {
+  background: #082b49 !important;
+  color: #fff !important;
+  border: 2px solid #83d9ee !important;
+}
+body.community-page main .community-idea-cta > .btn:hover,
+body.community-page main .community-idea-cta > a.btn:hover {
+  background: #103d60 !important;
+  color: #fff !important;
+  border-color: #a0e7f5 !important;
+}
