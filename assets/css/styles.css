@@ -13028,3 +13028,26 @@ html body main .home-approach-card .home-approach-expectations p {
   background-color: transparent !important;
   text-decoration: underline !important;
 }
+
+
+
+/* Homepage support-card links: lighter cyan-blue and closer to their descriptions. */
+html body main #support-options .service-choice-card .service-choice-content {
+  min-height: 0 !important;
+}
+html body main #support-options .service-choice-card .service-choice-content > p {
+  flex: 0 0 auto !important;
+  margin-bottom: 0 !important;
+}
+html body main #support-options .service-choice-card .service-choice-content > a.btn,
+html body main #support-options .service-choice-card .service-choice-content > a.btn.secondary {
+  align-self: flex-start !important;
+  margin-top: 12px !important;
+  color: #8edff3 !important;
+  -webkit-text-fill-color: #8edff3 !important;
+}
+html body main #support-options .service-choice-card .service-choice-content > a.btn:hover,
+html body main #support-options .service-choice-card .service-choice-content > a.btn.secondary:hover {
+  color: #b5f0fc !important;
+  -webkit-text-fill-color: #b5f0fc !important;
+}
