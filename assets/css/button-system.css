@@ -659,3 +659,76 @@ html body.services-page .services-followup-cta > a.btn {
     grid-row: auto !important;
   }
 }
+
+
+/* Business Support closing CTA: force a true two-column grid.
+   This prevents the copy column collapsing to a narrow min-content width. */
+html body.business-support-page main .cta.shared-enquiry-banner {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) max-content !important;
+  grid-template-rows: auto !important;
+  grid-auto-flow: row !important;
+  align-items: center !important;
+  justify-content: stretch !important;
+  column-gap: 32px !important;
+  row-gap: 18px !important;
+  width: 100% !important;
+  max-width: 1000px !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body.business-support-page main .cta.shared-enquiry-banner > .home-support-cta-copy {
+  display: block !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  justify-self: stretch !important;
+  align-self: center !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+  flex: none !important;
+}
+html body.business-support-page main .cta.shared-enquiry-banner > .home-support-cta-copy h2,
+html body.business-support-page main .cta.shared-enquiry-banner > .home-support-cta-copy p {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: break-word !important;
+}
+html body.business-support-page main .cta.shared-enquiry-banner > .home-support-cta-copy h2 {
+  font-size: 1.7rem !important;
+  line-height: 1.25 !important;
+}
+html body.business-support-page main .cta.shared-enquiry-banner > .home-support-cta-copy p {
+  font-size: 1.12rem !important;
+  line-height: 1.65 !important;
+}
+html body.business-support-page main .cta.shared-enquiry-banner > a.btn {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: end !important;
+  align-self: center !important;
+  width: auto !important;
+  max-width: 100% !important;
+  white-space: nowrap !important;
+}
+@media (max-width: 760px) {
+  html body.business-support-page main .cta.shared-enquiry-banner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto !important;
+    column-gap: 0 !important;
+  }
+  html body.business-support-page main .cta.shared-enquiry-banner > .home-support-cta-copy {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+  html body.business-support-page main .cta.shared-enquiry-banner > a.btn {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    justify-self: start !important;
+    white-space: normal !important;
+  }
+}
