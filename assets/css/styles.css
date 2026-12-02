@@ -12911,13 +12911,13 @@ html body .hero-actions a.btn {
    description size (e.g. "Custom logos for new or existing businesses..."). */
 html body main .home-approach-card .home-approach-copy > p,
 html body main .home-approach-card .home-approach-expectations p {
-  font-size: 1rem !important;
+  font-size: 1.03rem !important;
   line-height: 1.35 !important;
 }
 @media (max-width: 700px) {
   html body main .home-approach-card .home-approach-copy > p,
   html body main .home-approach-card .home-approach-expectations p {
-    font-size: .92rem !important;
+    font-size: 1rem !important;
     line-height: 1.35 !important;
   }
 }
