@@ -13894,3 +13894,25 @@ html.high-contrast body .accessibility-tools > button.accessibility-toggle {
   color: #fff !important;
   border-color: #83dff0 !important;
 }
+
+
+/* Mobile homepage support cards: keep headings aligned with the description,
+   not centred or indented within the text column. */
+@media (max-width: 620px) {
+  html body main #support-options .service-choice-card .service-choice-content {
+    align-items: flex-start !important;
+    text-align: left !important;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+  }
+  html body main #support-options .service-choice-card .service-choice-content > h3 {
+    display: block !important;
+    align-self: flex-start !important;
+    width: 100% !important;
+    margin: 0 0 8px !important;
+    padding: 0 !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+    transform: none !important;
+  }
+}
