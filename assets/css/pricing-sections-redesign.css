@@ -1035,3 +1035,63 @@ body.pricing-page #main .pricing-row-copy p + p {
     line-height: 1.48 !important;
   }
 }
+
+
+/* Final spacing and typography correction: service names stay prominent,
+   descriptions remain smaller, and divider rules sit close to each row. */
+body.pricing-page #main .pricing-layout {
+  gap: 0 !important;
+  row-gap: 0 !important;
+}
+body.pricing-page #main .pricing-layout > .pricing-category,
+body.pricing-page #main .pricing-layout > .pricing-category + .pricing-category {
+  margin: 0 !important;
+}
+body.pricing-page #main .pricing-category-content {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  grid-auto-rows: auto !important;
+}
+body.pricing-page #main .pricing-category-content > .pricing-row {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 5px 0 !important;
+  margin: 0 !important;
+  row-gap: 0 !important;
+}
+body.pricing-page #main .pricing-row-copy {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+body.pricing-page #main .pricing-row-copy h3 {
+  margin: 0 0 3px !important;
+  font-size: clamp(1.55rem, 1.85vw, 1.8rem) !important;
+  line-height: 1.16 !important;
+}
+body.pricing-page #main .pricing-row-copy p {
+  margin: 0 !important;
+  font-size: 1rem !important;
+  line-height: 1.42 !important;
+}
+body.pricing-page #main .pricing-row-copy p + p {
+  margin-top: 3px !important;
+}
+body.pricing-page #main .pricing-category-content > .pricing-row:not(:last-child)::after {
+  bottom: 0 !important;
+}
+@media (max-width: 700px) {
+  body.pricing-page #main .pricing-category-content > .pricing-row {
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 7px 0 !important;
+    row-gap: 5px !important;
+  }
+  body.pricing-page #main .pricing-row-copy h3 {
+    font-size: 1.45rem !important;
+    line-height: 1.18 !important;
+  }
+  body.pricing-page #main .pricing-row-copy p {
+    font-size: .98rem !important;
+    line-height: 1.42 !important;
+  }
+}
