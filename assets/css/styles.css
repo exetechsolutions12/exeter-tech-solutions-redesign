@@ -13834,3 +13834,38 @@ html.high-contrast .accessibility-toggle {
   color: #fff !important;
   border-color: #83dff0 !important;
 }
+
+
+/* Footer cookie settings: present as a quiet text control, not a highlighted link. */
+.footer .subfooter .cookie-settings-button,
+.footer .subfooter .cookie-settings-button:link,
+.footer .subfooter .cookie-settings-button:visited {
+  display: inline !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: #d4e5ef !important;
+  font: inherit !important;
+  font-size: inherit !important;
+  font-weight: 500 !important;
+  line-height: inherit !important;
+  text-decoration: none !important;
+  text-underline-offset: 0 !important;
+  vertical-align: baseline !important;
+  cursor: pointer !important;
+}
+.footer .subfooter .cookie-settings-button:hover {
+  color: #8de4fb !important;
+  text-decoration: underline !important;
+  background: transparent !important;
+}
+.footer .subfooter .cookie-settings-button:focus-visible {
+  outline: 2px solid #8de4fb !important;
+  outline-offset: 3px !important;
+  border-radius: 2px !important;
+}
