@@ -194,3 +194,18 @@ html body input[type="submit"]:focus-visible {
     font-size: 1.12rem !important;
   }
 }
+
+
+
+/* About page final CTA: dark text must override the shared white button text. */
+html body.about-page .about-final-cta-inner > a.btn,
+html body.about-page .about-final-cta-inner > a.btn:link,
+html body.about-page .about-final-cta-inner > a.btn:visited {
+  color: #082b4a !important;
+  -webkit-text-fill-color: #082b4a !important;
+}
+html body.about-page .about-final-cta-inner > a.btn:hover,
+html body.about-page .about-final-cta-inner > a.btn:focus-visible {
+  color: #031f38 !important;
+  -webkit-text-fill-color: #031f38 !important;
+}
