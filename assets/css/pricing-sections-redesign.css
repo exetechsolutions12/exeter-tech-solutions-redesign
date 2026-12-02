@@ -991,3 +991,47 @@ body.pricing-page #main .pricing-row-price {
     font-size: 1rem !important;
   }
 }
+
+
+
+/* Tight pricing rows: keep headings clearly above their descriptions and
+   bring divider lines close to the content rather than leaving blank bands. */
+body.pricing-page #main .pricing-layout {
+  row-gap: 0 !important;
+}
+body.pricing-page #main .pricing-category-content {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+body.pricing-page #main .pricing-category-content > .pricing-row {
+  padding-top: 11px !important;
+  padding-bottom: 11px !important;
+  margin: 0 !important;
+  row-gap: 0 !important;
+}
+body.pricing-page #main .pricing-row-copy h3 {
+  font-size: clamp(1.6rem, 1.9vw, 1.9rem) !important;
+  line-height: 1.18 !important;
+  margin: 0 0 4px !important;
+}
+body.pricing-page #main .pricing-row-copy p {
+  font-size: 1.04rem !important;
+  line-height: 1.48 !important;
+}
+body.pricing-page #main .pricing-row-copy p + p {
+  margin-top: 5px !important;
+}
+@media (max-width: 700px) {
+  body.pricing-page #main .pricing-category-content > .pricing-row {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+  }
+  body.pricing-page #main .pricing-row-copy h3 {
+    font-size: 1.5rem !important;
+    line-height: 1.2 !important;
+  }
+  body.pricing-page #main .pricing-row-copy p {
+    font-size: 1rem !important;
+    line-height: 1.48 !important;
+  }
+}
