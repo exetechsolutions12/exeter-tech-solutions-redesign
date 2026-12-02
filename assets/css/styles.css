@@ -13816,3 +13816,21 @@ html body.logo-design-page main > section.section.logo-process-section {
     padding-top: 18px !important;
   }
 }
+
+
+/* Site-wide accessibility launcher: light cyan fill with a clear cyan outline. */
+.accessibility-toggle {
+  background: #75d5e8 !important;
+  color: #05294a !important;
+  border: 2px solid #83dff0 !important;
+  box-shadow: 0 6px 20px rgba(5, 41, 74, .22) !important;
+}
+.accessibility-toggle:hover {
+  background: #8be0ef !important;
+  border-color: #a0e9f4 !important;
+}
+html.high-contrast .accessibility-toggle {
+  background: #000 !important;
+  color: #fff !important;
+  border-color: #83dff0 !important;
+}
