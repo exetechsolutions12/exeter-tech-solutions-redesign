@@ -1437,3 +1437,16 @@ body.community-page main .community-idea-cta > a.btn:hover {
     white-space: normal !important;
   }
 }
+
+
+/* Larger explanatory copy in the community introduction panel. */
+body.community-page main .community-idea-copy > p {
+  font-size: clamp(1.22rem, 1.35vw, 1.32rem) !important;
+  line-height: 1.78 !important;
+}
+@media (max-width: 760px) {
+  body.community-page main .community-idea-copy > p {
+    font-size: 1.12rem !important;
+    line-height: 1.68 !important;
+  }
+}
