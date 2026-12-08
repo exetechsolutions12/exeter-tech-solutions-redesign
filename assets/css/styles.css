@@ -14020,3 +14020,13 @@ html.high-contrast body .accessibility-tools > button.accessibility-toggle {
     text-indent: 0 !important;
   }
 }
+
+
+/* Reviews archive: override the archive card's white-star rule with the
+   same gold rating used by the homepage. */
+html body main .review-archive .review-card .review-rating .review-stars {
+  color: #f5c451 !important;
+}
+html body main .review-archive .review-card .review-rating .review-stars-empty {
+  color: #d7dee8 !important;
+}
