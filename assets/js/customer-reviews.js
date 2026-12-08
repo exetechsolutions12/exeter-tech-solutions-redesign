@@ -35,16 +35,23 @@
       var date = element("time", "review-date", formatDate(review.date));
       date.dateTime = review.date;
       dateRow.appendChild(date);
+
       var reviewSource = typeof review.customer === "string" ? review.customer.trim().toLowerCase() : "";
-      var isGoogleReview = reviewSource === "google review";
-      var isNextdoorReview = reviewSource === "nextdoor review";
-      var sourceIcon = element("img", "review-source-icon");
-      sourceIcon.src = isGoogleReview ? "assets/images/google-logo.png" : (isNextdoorReview ? "assets/images/nextdoor-logo.svg" : "assets/images/facebook-logo.svg");
-      sourceIcon.alt = isGoogleReview ? "Google review" : (isNextdoorReview ? "Nextdoor review" : "Facebook review");
-      sourceIcon.width = 28;
-      sourceIcon.height = 28;
-      sourceIcon.loading = "lazy";
-      dateRow.appendChild(sourceIcon);
+      var sourceConfig = {
+        "google review": { src: "assets/images/google-logo.png", alt: "Google review" },
+        "nextdoor review": { src: "assets/images/nextdoor-logo.svg", alt: "Nextdoor review" },
+        "facebook review": { src: "assets/images/facebook-logo.svg", alt: "Facebook review" }
+      };
+      var source = sourceConfig[reviewSource];
+      if (source) {
+        var sourceIcon = element("img", "review-source-icon");
+        sourceIcon.src = source.src;
+        sourceIcon.alt = source.alt;
+        sourceIcon.width = 28;
+        sourceIcon.height = 28;
+        sourceIcon.loading = "lazy";
+        dateRow.appendChild(sourceIcon);
+      }
       card.appendChild(dateRow);
     }
 
@@ -97,7 +104,7 @@
         if (!Number.isInteger(limit) || limit < 1) limit = entries.length;
         var selected = entries.slice(0, limit);
         container.replaceChildren();
-        selected.forEach(function (entry, index) {
+        selected.forEach(function (entry) {
           container.appendChild(renderReview(entry.review));
         });
         if (!selected.length) showFailure(container);
