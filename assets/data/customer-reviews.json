@@ -1,6 +1,90 @@
 {
   "reviews": [
     {
+      "id": "mammoth-strength-club-2026-12-02",
+      "date": "2026-12-02",
+      "rating": 5,
+      "text": "Cam is amazing to work with, I am so glad I found him! He’s polite, professional and very easy to work with. He helped me fix a multitude of tech issues.\n\nCam designed our new website, it’s great, we are super pleased with it. It’s very modern and easy to navigate, he’s done a fantastic job. He will continue to support us going forward. All reasonably priced too.\n\nI would not hesitate to recommend him for any tech problems or website designs.",
+      "customer": "Mammoth Strength Club"
+    },
+    {
+      "id": "facebook-laptop-support-2026-11-14",
+      "date": "2026-11-14",
+      "rating": 5,
+      "text": "Prompt, polite and sorted problems on my laptop within 1 hour for a very reasonable price. Will use Cam again.",
+      "customer": "Facebook Review"
+    },
+    {
+      "id": "facebook-photograph-transfers-2026-11-08",
+      "date": "2026-11-08",
+      "rating": 5,
+      "text": "Cam knew his stuff and sorted out my photograph transfers quickly, with no fuss and at a fee that was reasonable in my opinion.",
+      "customer": "Facebook Review"
+    },
+    {
+      "id": "nextdoor-phone-tablet-help-2026-11-07",
+      "date": "2026-11-07",
+      "rating": 5,
+      "text": "Cam helped sort out  my phone and tablet  problems  that have been plaguing me for ages !  A very friendly professional guy,  who was able explain the issues in a language that I could understand!😄 I would gladly seek his advice again in the future!",
+      "customer": "Nextdoor Review"
+    },
+    {
+      "id": "nextdoor-imac-backup-factory-reset-2026-11-01",
+      "date": "2026-11-01",
+      "rating": 5,
+      "text": "Cam is brilliant, friendly, professional, an all-round good guy. He came on a home visit to back up my computer and factory reset my iMac ready for sale. He is very knowledgeable and even complemented me on what little I do know! (kind of him). He even checked up a day later to make sure all was well - great customer service. I would highly recommend to anyone who needs help with all that techie stuff. Will definitely be calling on him again. So, come on people, support your local businesses ❤️",
+      "customer": "Nextdoor Review"
+    },
+    {
+      "id": "scouts-adventure-walks-logo-design-2026-10-28",
+      "date": "2026-10-28",
+      "rating": 5,
+      "text": "“Cam was brilliant at helping me design my logo for Scout’s Adventure Walks. He was friendly, patient and really listened to my ideas, helping me turn my vision into a logo I absolutely love. His creativity, attention to detail and willingness to make sure everything was just right made the whole process so easy. I’m so pleased with the finished result and would highly recommend Cam at Exeter Tech Solutions to anyone looking for help with their branding. Thank you, Cam!”",
+      "customer": "Scout’s Adventure Walks"
+    },
+    {
+      "id": "dawlish-laptop-repair-2026-10-21",
+      "date": "2026-10-21",
+      "rating": 5,
+      "text": "“Cam was so polite and full of knowledge. He was very efficient and the problem with my laptop was solved. I would have no hesitation using Cam again. HIGHLY RECOMMEND.”",
+      "customer": "Facebook Review"
+    },
+    {
+      "id": "google-review-2026-10-18",
+      "date": "2026-10-18",
+      "rating": 5,
+      "text": "“Cam did a great job in resolving my issues. He is extremely personable and professional and I cannot recommend him highly enough.”",
+      "customer": "Google Review"
+    },
+    {
+      "id": "kenton-home-visit-computer-support",
+      "date": "2026-10-16",
+      "rating": 5,
+      "text": "“Excellent communication. very respectful, knowledgeable and patient. very happy after  our home visit for our computer problem from Cam. would highly recommend as he goes that extra mile for customer satisfaction. Thank you so much.”",
+      "customer": "Facebook Review"
+    },
+    {
+      "id": "customer-helpful-fast-service",
+      "date": "2026-10-13",
+      "rating": 5,
+      "text": "“Very helpful and kind and fast service I’m happy with the support and service they gave me”",
+      "customer": "Facebook Review"
+    },
+    {
+      "id": "dawlish-website-design-testimonial",
+      "date": "2026-10-07",
+      "rating": 5,
+      "text": "“Today I have met with this wonderful individual, Cam Cater, who has started up this incredible service for people who need help with technical difficulties, it could be phones, laptops, computers, emails, internet, WiFi, websites, you name it ... he comes and sorts it for you ...\n\nHe is a fixer of all things technical ..as well as a creator of web sites. I can't recommend this guy enough. He has created us a website that left me speechless, did all his own research about Swish Housekeeping before we had even met, he was steps ahead of me, I didn't need to change a thing! His enthusiasm for his work is infectious, impressive and inspiring. If you ever find yourself stuck with a technical problem just give him a try, you won't be disappointed”",
+      "customer": "Swish Housekeeping"
+    },
+    {
+      "id": "exeter-small-business-gdpr-security",
+      "date": "2026-09-27",
+      "rating": 5,
+      "text": "“Cam has been brilliant in setting up my small business, ensuring my tech is GDPR compliant and secure, and installing software. So patient and approachable. I couldn't have done it so easily without him. Thank you so much Cam.”",
+      "customer": "Facebook Review"
+    },
+    {
       "id": "dawlish-helpful",
       "date": "2026-09-21",
       "rating": 5,
@@ -27,83 +111,6 @@
       "rating": 5,
       "text": "“Cam was very helpful sorting out my husband’s phone. He was on time, patient and very knowledgeable. Will most certainly use again and have no hesitation in recommending, especially for people like us who struggle a bit with modern technology.”",
       "customer": "Facebook Review"
-    },
-    {
-      "id": "exeter-small-business-gdpr-security",
-      "date": "2026-09-27",
-      "rating": 5,
-      "text": "“Cam has been brilliant in setting up my small business, ensuring my tech is GDPR compliant and secure, and installing software. So patient and approachable. I couldn't have done it so easily without him. Thank you so much Cam.”",
-      "customer": "Facebook Review"
-    },
-    {
-      "id": "dawlish-website-design-testimonial",
-      "date": "2026-10-07",
-      "rating": 5,
-      "text": "“Today I have met with this wonderful individual, Cam Cater, who has started up this incredible service for people who need help with technical difficulties, it could be phones, laptops, computers, emails, internet, WiFi, websites, you name it ... he comes and sorts it for you ...\n\nHe is a fixer of all things technical ..as well as a creator of web sites. I can't recommend this guy enough. He has created us a website that left me speechless, did all his own research about Swish Housekeeping before we had even met, he was steps ahead of me, I didn't need to change a thing! His enthusiasm for his work is infectious, impressive and inspiring. If you ever find yourself stuck with a technical problem just give him a try, you won't be disappointed”",
-      "customer": "Swish Housekeeping"
-    },
-    {
-      "id": "customer-helpful-fast-service",
-      "date": "2026-10-13",
-      "rating": 5,
-      "text": "“Very helpful and kind and fast service I’m happy with the support and service they gave me”",
-      "customer": "Facebook Review"
-    },
-    {
-      "id": "kenton-home-visit-computer-support",
-      "date": "2026-10-16",
-      "rating": 5,
-      "text": "“Excellent communication. very respectful, knowledgeable and patient. very happy after  our home visit for our computer problem from Cam. would highly recommend as he goes that extra mile for customer satisfaction. Thank you so much.”",
-      "customer": "Facebook Review"
-    },
-    {
-      "id": "google-review-2026-10-18",
-      "date": "2026-10-18",
-      "rating": 5,
-      "text": "“Cam did a great job in resolving my issues. He is extremely personable and professional and I cannot recommend him highly enough.”",
-      "customer": "Google Review"
-    },
-    {
-      "id": "dawlish-laptop-repair-2026-10-21",
-      "date": "2026-10-21",
-      "rating": 5,
-      "text": "“Cam was so polite and full of knowledge. He was very efficient and the problem with my laptop was solved. I would have no hesitation using Cam again. HIGHLY RECOMMEND.”",
-      "customer": "Facebook Review"
-    },
-    {
-      "id": "scouts-adventure-walks-logo-design-2026-10-28",
-      "date": "2026-10-28",
-      "rating": 5,
-      "text": "“Cam was brilliant at helping me design my logo for Scout’s Adventure Walks. He was friendly, patient and really listened to my ideas, helping me turn my vision into a logo I absolutely love. His creativity, attention to detail and willingness to make sure everything was just right made the whole process so easy. I’m so pleased with the finished result and would highly recommend Cam at Exeter Tech Solutions to anyone looking for help with their branding. Thank you, Cam!”",
-      "customer": "Scout’s Adventure Walks"
-    },
-    {
-      "id": "nextdoor-imac-backup-factory-reset-2026-11-01",
-      "date": "2026-11-01",
-      "rating": 5,
-      "text": "Cam is brilliant, friendly, professional, an all-round good guy. He came on a home visit to back up my computer and factory reset my iMac ready for sale. He is very knowledgeable and even complemented me on what little I do know! (kind of him). He even checked up a day later to make sure all was well - great customer service. I would highly recommend to anyone who needs help with all that techie stuff. Will definitely be calling on him again. So, come on people, support your local businesses ❤️",
-      "customer": "Nextdoor Review"
-    },
-    {
-      "id": "nextdoor-phone-tablet-help-2026-11-07",
-      "date": "2026-11-07",
-      "rating": 5,
-      "text": "Cam helped sort out  my phone and tablet  problems  that have been plaguing me for ages !  A very friendly professional guy,  who was able explain the issues in a language that I could understand!😄 I would gladly seek his advice again in the future!",
-      "customer": "Nextdoor Review"
-    },
-    {
-      "id": "facebook-photograph-transfers-2026-11-08",
-      "date": "2026-11-08",
-      "rating": 5,
-      "text": "Cam knew his stuff and sorted out my photograph transfers quickly, with no fuss and at a fee that was reasonable in my opinion.",
-      "customer": "Facebook Review"
-    },
-    {
-      "id": "mammoth-strength-club-2026-12-02",
-      "date": "2026-12-02",
-      "rating": 5,
-      "text": "Cam is amazing to work with, I am so glad I found him! He’s polite, professional and very easy to work with. He helped me fix a multitude of tech issues.\n\nCam designed our new website, it’s great, we are super pleased with it. It’s very modern and easy to navigate, he’s done a fantastic job. He will continue to support us going forward. All reasonably priced too.\n\nI would not hesitate to recommend him for any tech problems or website designs.",
-      "customer": "Mammoth Strength Club"
     }
   ]
 }
