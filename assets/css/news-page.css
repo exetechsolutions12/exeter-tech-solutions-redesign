@@ -1710,3 +1710,15 @@
     padding-right: 20px !important;
   }
 }
+
+
+/* Latest catch-up card: inset its text column without affecting the card or image. */
+.news-page .news-grid > article#news-a-little-catch-up-from-me > .news-feature-copy {
+  box-sizing:border-box !important; padding-left:28px !important; padding-right:28px !important;
+  min-width:0 !important;
+}
+@media (max-width:620px) {
+  .news-page .news-grid > article#news-a-little-catch-up-from-me > .news-feature-copy {
+    padding-left:0 !important; padding-right:0 !important;
+  }
+}
