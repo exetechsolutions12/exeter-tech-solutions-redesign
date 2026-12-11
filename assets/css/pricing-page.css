@@ -3872,3 +3872,28 @@ html body.pricing-page main #pricing-guidance-cta.cta > a.btn {
     width:auto !important; min-width:190px !important;
   }
 }
+
+
+/* Final alignment correction: centre the guidance panel in the same 1000px
+   content column as the pricing cards, rather than inheriting a narrow wrapper. */
+html body.pricing-page main > .pricing-guidance-section > .container {
+  display:block !important;
+  width:min(1000px,92%) !important;
+  max-width:1000px !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  padding-left:0 !important;
+  padding-right:0 !important;
+}
+html body.pricing-page main > .pricing-guidance-section #pricing-guidance-cta {
+  width:100% !important;
+  max-width:1000px !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  justify-self:stretch !important;
+}
+html body.pricing-page main #pricing-guidance-cta > a.btn {
+  gap:10px !important;
+  font-family:'Segoe UI',Arial,sans-serif !important;
+  letter-spacing:normal !important;
+}
