@@ -1694,3 +1694,19 @@
     border-radius: 20px !important;
   }
 }
+
+
+/* Centre the latest catch-up article content more comfortably within its card. */
+.news-page .news-grid > article#news-a-little-catch-up-from-me {
+  padding-left: 60px !important;
+  padding-right: 60px !important;
+}
+.news-page .news-grid > article#news-a-little-catch-up-from-me > .news-feature-copy {
+  padding-left: 0 !important;
+}
+@media (max-width: 620px) {
+  .news-page .news-grid > article#news-a-little-catch-up-from-me {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
