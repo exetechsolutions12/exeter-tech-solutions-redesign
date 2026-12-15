@@ -2393,3 +2393,129 @@ html body.news-page main > .section.soft .news-grid > article.news-feature > .ne
     max-width: 100% !important;
   }
 }
+
+
+/* Place each photo beside the opening copy; long stories flow below it. */
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+).news-feature:not(.news-feature-no-image),
+html body.news-page main > .section.soft .news-grid > article.news-feature:not(.news-feature-no-image) {
+  display: block !important;
+  min-height: 0 !important;
+  padding: clamp(28px, 3.4vw, 44px) !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+) > .news-feature-copy,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy {
+  display: flow-root !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+) > .news-feature-copy > img,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy > img {
+  float: right !important;
+  display: block !important;
+  width: 52% !important;
+  max-width: 620px !important;
+  min-width: 0 !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 4px 0 24px 32px !important;
+  border-radius: 18px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+) > .news-feature-copy p,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy p {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 0 16px !important;
+  color: rgba(239,246,255,.9) !important;
+  font-size: 1.08rem !important;
+  line-height: 1.8 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+) > .news-feature-copy p:last-child,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy p:last-child {
+  margin-bottom: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article#news-no-two-technology-visits-are-ever-quite-the-same > .news-feature-bottom {
+  clear: both !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 24px 0 0 !important;
+  padding: 0 !important;
+}
+@media (max-width: 900px) {
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+  ) > .news-feature-copy > img,
+  html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy > img {
+    float: none !important;
+    width: 100% !important;
+    max-width: 760px !important;
+    margin: 20px auto 24px !important;
+  }
+}
+@media (max-width: 620px) {
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same
+  ) > .news-feature-copy > img,
+  html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy > img {
+    max-width: 100% !important;
+    margin: 18px auto 22px !important;
+  }
+}
