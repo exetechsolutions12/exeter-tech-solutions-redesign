@@ -1796,3 +1796,467 @@ html body.news-page main > .section.soft .news-grid > article.news-feature.news-
     padding:22px 20px !important;
   }
 }
+
+
+/* Roomier, consistent News cards: matching frames, readable copy and large photos. */
+html body.news-page main > .section.soft > .container {
+  box-sizing: border-box !important;
+  width: min(100% - 48px, 1160px) !important;
+  max-width: 1160px !important;
+  margin: 0 auto !important;
+}
+html body.news-page main > .section.soft .news-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 26px !important;
+  width: 100% !important;
+  max-width: 1160px !important;
+  margin: 0 auto !important;
+  justify-items: stretch !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  min-height: 360px !important;
+  margin: 0 !important;
+  padding: clamp(28px, 3.4vw, 44px) !important;
+  border: 2px solid #83d9ee !important;
+  border-radius: 24px !important;
+  background: #0d3453 !important;
+  background-color: #0d3453 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #f4f8ff !important;
+  overflow: hidden !important;
+}
+html body.news-page main > .section.soft .news-grid > article.news-feature,
+html body.news-page main > .section.soft .news-grid > article.news-card {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  min-height: 360px !important;
+  margin: 0 !important;
+  padding: clamp(28px, 3.4vw, 44px) !important;
+  border: 2px solid #83d9ee !important;
+  border-radius: 24px !important;
+  background: #0d3453 !important;
+  background-color: #0d3453 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  color: #f4f8ff !important;
+  overflow: hidden !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+).news-feature:not(.news-feature-no-image),
+html body.news-page main > .section.soft .news-grid > article.news-feature:not(.news-feature-no-image) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.12fr) minmax(360px, .88fr) !important;
+  grid-template-rows: auto auto !important;
+  align-items: center !important;
+  column-gap: clamp(30px, 4vw, 54px) !important;
+  row-gap: 22px !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) > .news-feature-copy,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) > .news-feature-copy p,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy p {
+  width: 100% !important;
+  max-width: 68ch !important;
+  margin: 0 0 16px !important;
+  color: rgba(239,246,255,.9) !important;
+  font-size: 1.08rem !important;
+  line-height: 1.8 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) > .news-feature-copy p:last-child,
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-copy p:last-child {
+  margin-bottom: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) > img,
+html body.news-page main > .section.soft .news-grid > article.news-feature > img {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  max-height: 560px !important;
+  min-height: 0 !important;
+  justify-self: stretch !important;
+  align-self: center !important;
+  margin: 0 !important;
+  border-radius: 18px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+).news-feature-no-image,
+html body.news-page main > .section.soft .news-grid > article.news-feature-no-image {
+  display: block !important;
+  min-height: 360px !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+).news-feature-no-image > .news-feature-copy p,
+html body.news-page main > .section.soft .news-grid > article.news-feature-no-image > .news-feature-copy p,
+html body.news-page main > .section.soft .news-grid > article.news-card p {
+  max-width: 82ch !important;
+}
+html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-bottom {
+  grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) h2,
+html body.news-page main > .section.soft .news-grid > article.news-feature h2,
+html body.news-page main > .section.soft .news-grid > article.news-card h2 {
+  margin: 0 0 18px !important;
+  color: #ffffff !important;
+  font-size: clamp(1.7rem, 2.6vw, 2.2rem) !important;
+  line-height: 1.3 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) time,
+html body.news-page main > .section.soft .news-grid > article.news-feature time,
+html body.news-page main > .section.soft .news-grid > article.news-card time {
+  display: inline-block !important;
+  margin: 0 0 14px !important;
+  color: #b8cbdc !important;
+  font-size: 1rem !important;
+  line-height: 1.5 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) ul,
+html body.news-page main > .section.soft .news-grid > article.news-feature ul {
+  margin: 18px 0 22px !important;
+  padding-left: 24px !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) li,
+html body.news-page main > .section.soft .news-grid > article.news-feature li {
+  margin-bottom: 10px !important;
+  color: rgba(239,246,255,.9) !important;
+  font-size: 1.05rem !important;
+  line-height: 1.75 !important;
+}
+html body.news-page main > .section.soft .news-grid > article.news-card {
+  display: block !important;
+}
+html body.news-page main > .section.soft .news-grid > article.news-card > p {
+  margin: 0 0 16px !important;
+  color: rgba(239,246,255,.9) !important;
+  font-size: 1.08rem !important;
+  line-height: 1.8 !important;
+}
+html body.news-page main > .section.soft .news-grid > article.news-card > p:last-of-type {
+  margin-bottom: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) .news-feature-copy *,
+html body.news-page main > .section.soft .news-grid > article.news-feature .news-feature-copy *,
+html body.news-page main > .section.soft .news-grid > article.news-feature .news-feature-bottom,
+html body.news-page main > .section.soft .news-grid > article.news-feature .news-highlights,
+html body.news-page main > .section.soft .news-grid > article.news-feature .news-highlights li,
+html body.news-page main > .section.soft .news-grid > article.news-card > * {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+) .button-row,
+html body.news-page main > .section.soft .news-grid > article.news-feature .button-row,
+html body.news-page main > .section.soft .news-grid > article.news-card .button-row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  margin-top: 20px !important;
+  padding-top: 0 !important;
+}
+@media (max-width: 900px) {
+  html body.news-page main > .section.soft > .container {
+    width: calc(100% - 40px) !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+  ).news-feature:not(.news-feature-no-image),
+  html body.news-page main > .section.soft .news-grid > article.news-feature:not(.news-feature-no-image) {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 24px !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+  ) > img,
+  html body.news-page main > .section.soft .news-grid > article.news-feature > img {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 560px !important;
+    justify-self: center !important;
+    align-self: start !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article.news-feature > .news-feature-bottom {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}
+@media (max-width: 620px) {
+  html body.news-page main > .section.soft > .container {
+    width: calc(100% - 32px) !important;
+  }
+  html body.news-page main > .section.soft .news-grid {
+    gap: 18px !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+  ),
+  html body.news-page main > .section.soft .news-grid > article.news-feature,
+  html body.news-page main > .section.soft .news-grid > article.news-card {
+    min-height: 0 !important;
+    padding: 24px 20px !important;
+    border-radius: 20px !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+  ) h2,
+  html body.news-page main > .section.soft .news-grid > article.news-feature h2,
+  html body.news-page main > .section.soft .news-grid > article.news-card h2 {
+    font-size: 1.55rem !important;
+    line-height: 1.32 !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-a-little-catch-up-from-me,
+  #news-first-smartphone-at-80-digital-confidence-visits,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-uk-landline-digital-phone-transition,
+  #news-five-simple-tech-tips,
+  #news-christmas-gift-cards-featured,
+  #news-no-two-technology-visits-are-ever-quite-the-same,
+  #news-exeter-tech-solutions-joins-teigntrades,
+  #news-a-small-milestone-for-the-business,
+  #news-exeter-tech-solutions-opens-for-enquiries
+  ) > img,
+  html body.news-page main > .section.soft .news-grid > article.news-feature > img {
+    max-height: 520px !important;
+  }
+}
