@@ -2519,3 +2519,92 @@ html body.news-page main > .section.soft .news-grid > article#news-no-two-techno
     margin: 18px auto 22px !important;
   }
 }
+
+
+/* Shorter photo stories keep the familiar side-by-side layout. */
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+).news-feature:not(.news-feature-no-image) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.08fr) minmax(360px, .92fr) !important;
+  grid-template-rows: auto !important;
+  align-items: center !important;
+  column-gap: clamp(30px, 4vw, 54px) !important;
+  row-gap: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+) > .news-feature-copy {
+  display: block !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body.news-page main > .section.soft .news-grid > article:is(
+  #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+) > img {
+  float: none !important;
+  position: static !important;
+  display: block !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 0 !important;
+  justify-self: stretch !important;
+  align-self: center !important;
+  border-radius: 18px !important;
+  object-fit: contain !important;
+  transform: none !important;
+}
+@media (max-width: 900px) {
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+  ).news-feature:not(.news-feature-no-image) {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 24px !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+  ) > .news-feature-copy {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+  ) > img {
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+    max-width: 760px !important;
+    justify-self: center !important;
+  }
+}
+@media (max-width: 620px) {
+  html body.news-page main > .section.soft .news-grid > article:is(
+    #news-festive-catch-up-swish-housekeeping,
+  #news-circular-social-feature-exeter-tech-solutions,
+  #news-christmas-gift-cards-featured
+  ) > img {
+    max-width: 100% !important;
+  }
+}
