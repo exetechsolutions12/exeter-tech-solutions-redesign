@@ -2608,3 +2608,40 @@ html body.news-page main > .section.soft .news-grid > article:is(
     max-width: 100% !important;
   }
 }
+
+
+/* Keep shorter news stories in a clear two-column card on desktop. */
+@media (min-width: 901px) {
+  html body.news-page main > .section.soft .news-grid > article#news-festive-catch-up-swish-housekeeping,
+  html body.news-page main > .section.soft .news-grid > article#news-circular-social-feature-exeter-tech-solutions,
+  html body.news-page main > .section.soft .news-grid > article#news-christmas-gift-cards-featured {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+    align-items: center !important;
+    gap: clamp(24px, 3vw, 44px) !important;
+    min-height: 0 !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article#news-festive-catch-up-swish-housekeeping > .news-feature-copy,
+  html body.news-page main > .section.soft .news-grid > article#news-circular-social-feature-exeter-tech-solutions > .news-feature-copy,
+  html body.news-page main > .section.soft .news-grid > article#news-christmas-gift-cards-featured > .news-feature-copy {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+  }
+  html body.news-page main > .section.soft .news-grid > article#news-festive-catch-up-swish-housekeeping > img,
+  html body.news-page main > .section.soft .news-grid > article#news-circular-social-feature-exeter-tech-solutions > img,
+  html body.news-page main > .section.soft .news-grid > article#news-christmas-gift-cards-featured > img {
+    float: none !important;
+    position: static !important;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+  }
+}
