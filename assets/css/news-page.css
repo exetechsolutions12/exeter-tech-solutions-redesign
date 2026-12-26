@@ -2645,3 +2645,67 @@ html body.news-page main > .section.soft .news-grid > article:is(
     margin: 0 !important;
   }
 }
+
+
+/* Christmas 2026 update: match the established featured-news side-by-side layout. */
+@media (min-width: 901px) {
+  html body.news-page main > .section.soft .news-grid > article#news-merry-christmas-2026 {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+    align-items: center !important;
+    gap: clamp(24px, 3vw, 44px) !important;
+    min-height: 0 !important;
+  }
+
+  html body.news-page main > .section.soft .news-grid > article#news-merry-christmas-2026 > .news-feature-copy {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    min-width: 0 !important;
+  }
+
+  html body.news-page main > .section.soft .news-grid > article#news-merry-christmas-2026 > .news-feature-image {
+    float: none !important;
+    position: static !important;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 !important;
+    justify-self: stretch !important;
+    align-self: center !important;
+    border-radius: 18px !important;
+    object-fit: contain !important;
+  }
+}
+
+@media (max-width: 900px) {
+  html body.news-page main > .section.soft .news-grid > article#news-merry-christmas-2026 {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto !important;
+    row-gap: 24px !important;
+  }
+
+  html body.news-page main > .section.soft .news-grid > article#news-merry-christmas-2026 > .news-feature-copy {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+
+  html body.news-page main > .section.soft .news-grid > article#news-merry-christmas-2026 > .news-feature-image {
+    float: none !important;
+    position: static !important;
+    grid-column: 1 !important;
+    grid-row: 2 !important;
+    width: min(100%, 760px) !important;
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0 auto !important;
+    justify-self: center !important;
+  }
+}
